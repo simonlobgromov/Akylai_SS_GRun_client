@@ -1,0 +1,66 @@
+#!/bin/sh
+
+# PIDFILE="/var/run/$DAEMON.pid"
+# BLUETOOTHD_ARGS="-n --compat --experimental -f /etc/bluetooth.conf"
+
+# # shellcheck source=/dev/null
+# [ -r "/etc/default/$DAEMON" ] && . "/etc/default/$DAEMON"
+
+start() {
+	# hciattach ttymxc0 any -s 115200 115200 flow dtron
+	# hciconfig hci0 up
+	# sleep 1
+	# # change baud rate to 3 Mbps
+	# hcitool -i hci0 cmd 0x3F 0x0009 0xC0 0xC6 0x2D 0x00
+	# killall hciattach
+	# sleep 1
+	# # reconnect at 3 Mbps
+	# hciattach ttymxc0 any -s 3000000 3000000 flow dtron
+	# sleep 1
+	# hciconfig hci0 reset
+	# sleep 3
+
+	# start-stop-daemon -S -q -m -b -p "$PIDFILE" -x "/usr/libexec/bluetooth/bluetoothd" -- $BLUETOOTHD_ARGS
+	# sleep 1
+	# bluetoothctl discoverable on
+	# export DBUS_SESSION_BUS_ADDRESS="unix:path=/var/run/dbus/system_bus_socket"
+	# /usr/bin/bluealsa -p a2dp-sink --a2dp-force-audio-cd -i hci0 &
+	# sleep 1
+	# /usr/bin/bluealsa-aplay --pcm-buffer-time=200000 00:00:00:00:00:00 &
+	# (yes | /usr/bin/bt-agent) &
+	python /root/akylai/run_always.py
+}
+
+stop() {
+	killall python
+	# killall bluealsa
+	# killall bt-agent
+	# start-stop-daemon -K -q -p "$PIDFILE"
+}
+
+restart() {
+	stop
+	sleep 1
+	start
+}
+
+reload() {
+	python python /root/akylai/run_always.py
+	# printf 'Reloading %s: ' "$DAEMON"
+	# start-stop-daemon -K -s HUP -q -p "$PIDFILE"
+	# status=$?
+	# if [ "$status" -eq 0 ]; then
+	# 	echo "OK"
+	# else
+	# 	echo "FAIL"
+	# fi
+	# return "$status"
+}
+
+# case "$1" in
+# 	start|stop|restart|reload)
+# 		"$1";;
+# 	*)
+# 		echo "Usage: $0 {start|stop|restart|reload}"
+# 		exit 1
+# esac
