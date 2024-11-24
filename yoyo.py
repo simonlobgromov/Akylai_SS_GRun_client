@@ -8,8 +8,8 @@ import requests
 import subprocess
 from gradio_client import Client, file
 from scipy.signal import resample
-from about_me.about_me import get_json_info
-
+from settings_info_device.about_me import get_json_info
+from settings_info_device.make_settings import MakeSettings
 
 def resample_wav(input_file, output_file, new_sample_rate):
     """
@@ -58,7 +58,7 @@ def send_file(filename):
     result = client.predict(
         audio_path=file('/root/akylai/streams/recording.wav'),
         speaking_rate=0.8,
-        json_input=file('./about_me/device_info.json'),
+        json_input=file('./settings_info_device/device_info.json'),
         api_name="/process_audio"
     )
     print(result)
@@ -131,10 +131,13 @@ def start_recording():
                 user_recording = []  # Clear the recording buffer after saving
 
                 print("Sending")
-                result = send_file("./streams/recording.wav")
+                audio_path, setting_config = send_file("./streams/recording.wav")
+                print(setting_config)
+                make_settings = MakeSettings(setting_config)
+                make_settings()
 
                 print("Playing")
-                resample_wav(result, './resampled.wav', 44100)
+                resample_wav(audio_path, './resampled.wav', 44100)
                 play_answer(stream, './resampled.wav')
 
 

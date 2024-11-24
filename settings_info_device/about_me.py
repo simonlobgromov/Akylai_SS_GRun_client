@@ -42,7 +42,7 @@ def get_json_info()->None:
 
 				}
 
-	filename = "./about_me/device_info.json"
+	filename = "./settings_info_device/device_info.json"
 	with open(filename, "w") as json_file:
 	    json.dump(info_dict, json_file, indent=4)
 
