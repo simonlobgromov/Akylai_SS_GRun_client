@@ -100,7 +100,9 @@ class CRNN(nn.Module):
 config = TaskConfig(hidden_size=32)
 model = CRNN(config)
 melspec = LogMelspec(config=TaskConfig)
-model.load_state_dict(torch.load("./akylay_kws_V_1.pth", map_location=torch.device('cpu')))
+checkpoint_path = "./wake_model/akylay_kws_V_1.pth"
+checkpoint = torch.load(checkpoint_path, map_location=torch.device('cpu'))
+model.load_state_dict(checkpoint)
 model.eval()
 
 def get_proba(audio:torch.tensor)->float:

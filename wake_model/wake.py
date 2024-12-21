@@ -1,5 +1,4 @@
 import torch
-import dataclasses
 import pyaudio
 from collections import deque
 from model import get_proba
@@ -23,7 +22,7 @@ print("Recording...")
 
 buffer = deque(maxlen=BUFFER_SIZE)
 while True:
-    data = stream.read(CHUNK)
+    data = stream.read(CHUNK, exception_on_overflow=False)
     chunk = torch.frombuffer(data, dtype=torch.float32)
     buffer.append(chunk)
     if len(buffer) < BUFFER_SIZE:

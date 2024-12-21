@@ -6,3 +6,4 @@ pillow
 gradio_client
 scipy
 geocoder
+opencv-python
