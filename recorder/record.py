@@ -1,8 +1,9 @@
 import torch
 import scipy.io.wavfile as wavfile
 from collections import deque
+from castom_logger import CustomLogger
 
-
+logger = CustomLogger()
 
 class Recording:
 
@@ -13,6 +14,7 @@ class Recording:
         self.TOLERANCE = config.TOLERANCE
         self.THRESHOLD_VAD = config.THRESHOLD_VAD
         self.REC_PATH = config.REC_PATH
+        self.file_created = False
 
 
     def __call__(self, communication, vad_fun)->None:
@@ -24,9 +26,9 @@ class Recording:
         min_num_chunks = self.MIN_NUM_CHUNKS
         num_empty_end_chunks = self.NUM_EMPTY_END_CHUNKS
         tolerance = self.TOLERANCE
-        skeep_iter = True
+        skeep_iter = True # need more then 1 (may be)
 
-        print('listen')
+        logger.info('recorder is listening')
         while True:
             data = communication.stream.read(communication.CHUNK, exception_on_overflow=False)
             chunk = torch.frombuffer(data, dtype=torch.float32)
@@ -57,16 +59,23 @@ class Recording:
                     if vad_proba > self.THRESHOLD_VAD:
                         start_critery = True
                         audio.extend(buffer)
-                        print('#___START REC___#')
+                        logger.info(f'#___START REC___ VAD_prob: {vad_proba} #')
 
                 else:
                     stop_critery = True
 
             if stop_critery:
-                print('#___STOP REC___#')
+                logger.info(f'#___STOP REC___ VAD_prob: {vad_proba} #')
                 break
 
 
-        waveform = torch.cat(audio)
-        path = self.REC_PATH
-        wavfile.write(path, communication.RATE, waveform.numpy())
+        if len(audio) > 10: # add into CONFIG !!!
+            self.file_created = True
+            path = self.REC_PATH
+            waveform = torch.cat(audio)
+            logger.info('Start saving file')
+            wavfile.write(path, communication.RATE, waveform.numpy())
+            logger.info('File saved')
+        else:
+            logger.info('File not created!!')
+            self.file_created = False

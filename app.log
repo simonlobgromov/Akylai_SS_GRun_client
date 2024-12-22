@@ -1,0 +1,107 @@
+2024-12-22 14:49:17,263.263 - CustomLogger - INFO - Start stream
+2024-12-22 14:49:17,268.268 - CustomLogger - INFO - START LISTENING
+2024-12-22 14:49:26,512.512 - CustomLogger - INFO - __OY__! WW_prob: 0.9728482961654663, VAD_prob: 0.5041502118110657
+2024-12-22 14:49:26,515.515 - CustomLogger - INFO - recorder is listening
+2024-12-22 14:49:29,204.204 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.7426393628120422 #
+2024-12-22 14:49:31,124.124 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.4895227253437042 #
+2024-12-22 14:49:31,129.129 - CustomLogger - INFO - Start saving file
+2024-12-22 14:49:31,131.131 - CustomLogger - INFO - File saved
+2024-12-22 14:49:31,132.132 - CustomLogger - INFO - Audio terminate
+2024-12-22 14:49:31,136.136 - CustomLogger - INFO - Start send_file()
+2024-12-22 14:52:14,637.637 - CustomLogger - INFO - End send_file(). File ressived
+2024-12-22 14:52:14,638.638 - CustomLogger - INFO - Start PLAY
+2024-12-22 14:57:45,579.579 - CustomLogger - INFO - Fun click()
+2024-12-22 14:57:47,855.855 - CustomLogger - INFO - Start stream
+2024-12-22 14:57:47,858.858 - CustomLogger - INFO - START LISTENING
+2024-12-22 14:57:58,219.219 - CustomLogger - INFO - __OY__! WW_prob: 0.959550678730011, VAD_prob: 0.8171401619911194
+2024-12-22 14:57:58,221.221 - CustomLogger - INFO - recorder is listening
+2024-12-22 14:57:58,403.403 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.7728657722473145 #
+2024-12-22 14:58:00,431.431 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.6537940502166748 #
+2024-12-22 14:58:00,432.432 - CustomLogger - INFO - Start saving file
+2024-12-22 14:58:00,434.434 - CustomLogger - INFO - File saved
+2024-12-22 14:58:00,434.434 - CustomLogger - INFO - Audio terminate
+2024-12-22 14:58:00,438.438 - CustomLogger - INFO - Start send_file()
+2024-12-22 15:00:13,058.058 - CustomLogger - INFO - End send_file(). File ressived
+2024-12-22 15:00:13,059.059 - CustomLogger - INFO - Start PLAY
+2024-12-22 15:01:36,324.324 - CustomLogger - INFO - Fun click()
+2024-12-22 15:01:38,599.599 - CustomLogger - INFO - Start stream
+2024-12-22 15:01:38,602.602 - CustomLogger - INFO - START LISTENING
+2024-12-22 15:08:26,536.536 - CustomLogger - INFO - __OY__! WW_prob: 0.9857608675956726, VAD_prob: 0.6295797228813171
+2024-12-22 15:08:26,538.538 - CustomLogger - INFO - recorder is listening
+2024-12-22 15:08:32,668.668 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.05220511555671692 #
+2024-12-22 15:12:25,790.790 - CustomLogger - INFO - Fun click()
+2024-12-22 15:12:28,067.067 - CustomLogger - INFO - Start stream
+2024-12-22 15:12:28,070.070 - CustomLogger - INFO - START LISTENING
+2024-12-22 15:13:01,232.232 - CustomLogger - INFO - __OY__! WW_prob: 0.9848089814186096, VAD_prob: 0.8473880887031555
+2024-12-22 15:13:01,235.235 - CustomLogger - INFO - recorder is listening
+2024-12-22 15:13:01,458.458 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.8138501048088074 #
+2024-12-22 15:13:03,284.284 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.15964804589748383 #
+2024-12-22 15:13:03,286.286 - CustomLogger - INFO - Start saving file
+2024-12-22 15:13:03,288.288 - CustomLogger - INFO - File saved
+2024-12-22 15:13:03,289.289 - CustomLogger - INFO - Audio terminate
+2024-12-22 15:13:03,293.293 - CustomLogger - INFO - Start send_file()
+2024-12-22 15:13:16,266.266 - CustomLogger - ERROR - gradio client ERROR: The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=True in launch().
+2024-12-22 15:13:16,267.267 - CustomLogger - INFO - End send_file(). File ressived
+2024-12-22 15:14:01,472.472 - CustomLogger - INFO - Fun click()
+2024-12-22 15:14:03,748.748 - CustomLogger - INFO - Start stream
+2024-12-22 15:14:03,751.751 - CustomLogger - INFO - START LISTENING
+2024-12-22 15:14:09,391.391 - CustomLogger - INFO - __OY__! WW_prob: 0.9830350875854492, VAD_prob: 0.7883503437042236
+2024-12-22 15:14:09,394.394 - CustomLogger - INFO - recorder is listening
+2024-12-22 15:14:09,564.564 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.7450556755065918 #
+2024-12-22 15:14:11,283.283 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.15977750718593597 #
+2024-12-22 15:14:11,284.284 - CustomLogger - INFO - Start saving file
+2024-12-22 15:14:11,286.286 - CustomLogger - INFO - File saved
+2024-12-22 15:14:11,286.286 - CustomLogger - INFO - Audio terminate
+2024-12-22 15:14:11,290.290 - CustomLogger - INFO - Start send_file()
+2024-12-22 15:14:23,444.444 - CustomLogger - ERROR - gradio client ERROR: The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=True in launch().
+2024-12-22 15:14:23,445.445 - CustomLogger - INFO - End send_file(). File ressived
+2024-12-22 15:14:53,451.451 - CustomLogger - INFO - Fun click()
+2024-12-22 15:14:55,727.727 - CustomLogger - INFO - Start stream
+2024-12-22 15:14:55,730.730 - CustomLogger - INFO - START LISTENING
+2024-12-22 15:15:00,361.361 - CustomLogger - INFO - __OY__! WW_prob: 0.9843681454658508, VAD_prob: 0.31800684332847595
+2024-12-22 15:15:00,364.364 - CustomLogger - INFO - recorder is listening
+2024-12-22 15:15:06,493.493 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.044426847249269485 #
+2024-12-22 15:15:06,494.494 - CustomLogger - INFO - File not created!!
+2024-12-22 15:15:06,494.494 - CustomLogger - INFO - Audio terminate
+2024-12-22 15:16:37,501.501 - CustomLogger - INFO - Fun click()
+2024-12-22 15:16:39,774.774 - CustomLogger - INFO - Start stream
+2024-12-22 15:16:39,777.777 - CustomLogger - INFO - START LISTENING
+2024-12-22 15:16:48,638.638 - CustomLogger - INFO - __OY__! WW_prob: 0.9704911112785339, VAD_prob: 0.7254547476768494
+2024-12-22 15:16:48,641.641 - CustomLogger - INFO - recorder is listening
+2024-12-22 15:16:48,849.849 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.7167490124702454 #
+2024-12-22 15:16:50,459.459 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.14438585937023163 #
+2024-12-22 15:16:50,460.460 - CustomLogger - INFO - Start saving file
+2024-12-22 15:16:50,462.462 - CustomLogger - INFO - File saved
+2024-12-22 15:16:50,462.462 - CustomLogger - INFO - Audio terminate
+2024-12-22 15:16:50,466.466 - CustomLogger - INFO - Start send_file()
+2024-12-22 15:17:04,275.275 - CustomLogger - ERROR - gradio client ERROR: The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=True in launch().
+2024-12-22 15:17:04,276.276 - CustomLogger - INFO - End send_file(). File ressived
+2024-12-22 15:19:09,853.853 - CustomLogger - INFO - Fun click()
+2024-12-22 15:19:12,128.128 - CustomLogger - INFO - Start stream
+2024-12-22 15:19:12,131.131 - CustomLogger - INFO - START LISTENING
+2024-12-22 15:19:19,865.865 - CustomLogger - INFO - __OY__! WW_prob: 0.9631841778755188, VAD_prob: 0.8151558041572571
+2024-12-22 15:19:19,868.868 - CustomLogger - INFO - recorder is listening
+2024-12-22 15:19:20,053.053 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.8007503151893616 #
+2024-12-22 15:19:25,436.436 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.13859398663043976 #
+2024-12-22 15:19:25,442.442 - CustomLogger - INFO - Start saving file
+2024-12-22 15:19:25,446.446 - CustomLogger - INFO - File saved
+2024-12-22 15:19:25,446.446 - CustomLogger - INFO - Audio terminate
+2024-12-22 15:19:25,450.450 - CustomLogger - INFO - Start send_file()
+2024-12-22 15:23:01,813.813 - CustomLogger - INFO - End send_file(). File ressived
+2024-12-22 15:23:01,814.814 - CustomLogger - INFO - Start PLAY
+2024-12-22 15:30:43,633.633 - CustomLogger - INFO - Fun click()
+2024-12-22 15:30:45,896.896 - CustomLogger - INFO - Start stream
+2024-12-22 15:30:45,901.901 - CustomLogger - INFO - START LISTENING
+2024-12-22 15:30:53,807.807 - CustomLogger - INFO - __OY__! WW_prob: 0.9653828144073486, VAD_prob: 0.5001435875892639
+2024-12-22 15:30:53,813.813 - CustomLogger - INFO - recorder is listening
+2024-12-22 15:30:55,619.619 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.8470792770385742 #
+2024-12-22 15:30:59,459.459 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.17461971938610077 #
+2024-12-22 15:30:59,464.464 - CustomLogger - INFO - Start saving file
+2024-12-22 15:30:59,467.467 - CustomLogger - INFO - File saved
+2024-12-22 15:30:59,468.468 - CustomLogger - INFO - Audio terminate
+2024-12-22 15:30:59,472.472 - CustomLogger - INFO - Start send_file()
+2024-12-22 15:33:09,860.860 - CustomLogger - INFO - End send_file(). File ressived
+2024-12-22 15:33:09,861.861 - CustomLogger - INFO - Start PLAY
+2024-12-22 15:33:45,098.098 - CustomLogger - INFO - Fun click()
+2024-12-22 15:33:47,354.354 - CustomLogger - INFO - Start stream
+2024-12-22 15:33:47,357.357 - CustomLogger - INFO - START LISTENING

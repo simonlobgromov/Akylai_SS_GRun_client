@@ -1,4 +1,5 @@
 import dataclasses
+import pyaudio
 
 @dataclasses.dataclass
 class Config:
@@ -24,7 +25,7 @@ class Config:
     """   
 
 
-    FORMAT = pyaudio.paFloat32,
+    FORMAT = pyaudio.paFloat32
     CHANNELS: int = 1
     RATE: int = 16000
     CHUNK: int = 1280
