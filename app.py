@@ -3,9 +3,9 @@ import pyaudio
 from scipy.io.wavfile import read
 from collections import deque
 from wake_model.model import get_proba
-from VAD_model.vad import speech_detection
+from VAD_model.vad import SileroVAD
 from recorder.record import Recording
-from animation.gif import animate
+from animation.gif import Animate
 import threading
 import subprocess
 from gradio_client import Client, file
@@ -13,27 +13,31 @@ from settings_info_device.about_me import get_json_info
 from settings_info_device.make_settings import MakeSettings
 from config import Config
 from castom_logger import CustomLogger
-import time
 
 
 HF_TOKEN = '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'
 client = Client("the-cramer-project/AkylAI_assistant", hf_token=HF_TOKEN)
+
 config = Config()
-get_rec = Recording(config)
 logger = CustomLogger()
+get_rec = Recording(config, logger)
+vad = SileroVAD(config=config, logger=logger)
+animate = Animate()
+
 
 def click()->None:
     command = ["aplay", './service_sounds/click.wav']
-    logger.info('Fun click()')
+    logger.info('Play click()')
     try:
         result = subprocess.run(command, check=True, text=True, capture_output=True)
-        print("Play:", result.stdout)
     except subprocess.CalledProcessError as e:
         logger.error(f"Fucking ERROR: {str(e.stderr)}")
+
 
 def send_file()->tuple:
 
     logger.info('Start send_file()')
+    animate.set_task('sending')
     try:
         result = client.predict(
             audio_path=file(config.REC_PATH),
@@ -48,22 +52,14 @@ def send_file()->tuple:
     return result
 
 def scenario(communication):
-    # sample_rate, data = read("./service_sounds/click.wav")
-    # communication.stop_stream()
-    # communication.start_stream(True)
 
-    # for i in range(0, len(data), communication.CHUNK):
-    #     communication.stream.write(data[i:i + communication.CHUNK].tobytes())
-    
-    # communication.stop_stream()
-    # communication.start_stream()
-    
-    animation_thread = threading.Thread(target=animate, args=(threading.current_thread(),))
+    animate.set_task('recording')
+    animation_thread = threading.Thread(target=animate.play_gif, args=(threading.current_thread(),))
     device_info_thread = threading.Thread(target=get_json_info)
     animation_thread.start()
     device_info_thread.start()
 
-    get_rec(communication, speech_detection)
+    get_rec(communication, vad)
     communication.audio_terminate()
 
     device_info_thread.join()
@@ -75,10 +71,13 @@ def scenario(communication):
 
         command = ["aplay", audio_path]
         try:
+            animate.set_task('play_answer')
             logger.info('Start PLAY')
             result = subprocess.run(command, check=True, text=True, capture_output=True)
         except subprocess.CalledProcessError as e:
             logger.error(f"PLAY ERROR: {str(e.stderr)}")
+    
+    animate.set_task('terminate_session')
 
 
 class Stream:
@@ -116,39 +115,82 @@ class Stream:
         self.audio.terminate()
 
 
-click()
-time.sleep(1)
 
-communication = Stream(config)
-buffer = deque(maxlen=config.WW_BUFFER_SIZE)
-speech_detected_counter = 0
-communication.start_stream()
+def main()->None:
 
-logger.info('START LISTENING')
-while True:
-    data = communication.stream.read(config.CHUNK, exception_on_overflow=False)
-    chunk = torch.frombuffer(data, dtype=torch.float32)
-    buffer.append(chunk)
+    communication = Stream(config)
+    buffer = deque(maxlen=config.WW_BUFFER_SIZE)
+    speech_detected_counter = 0
+    communication.start_stream()
+    num_iter_reset_vad = config.NUM_ITER_RESET_VAD
 
-    if len(buffer) < config.WW_BUFFER_SIZE:
-        continue
 
-    waveform = torch.cat(tuple(buffer))
-    vad_prob = speech_detection(chunk)
+    logger.info('START LISTENING')
+    while True:
+        data = communication.stream.read(config.CHUNK, exception_on_overflow=False)
+        chunk = torch.frombuffer(data, dtype=torch.float32)
+        buffer.append(chunk)
 
-    if vad_prob > config.THRESHOLD_VAD or speech_detected_counter > 0:
-        if speech_detected_counter == 0:
-            speech_detected_counter = config.HOLD_COUNT
+        if len(buffer) < config.WW_BUFFER_SIZE:
+            continue
 
-        prob_true = get_proba(waveform)
-        print(f'Probability of AkylAi: {prob_true}')
+        waveform = torch.cat(tuple(buffer))
+        vad_prob = vad.process_chunk(chunk)
 
-        if prob_true >= config.THRESHOLD_WW:
-            logger.info(f'__OY__! WW_prob: {prob_true}, VAD_prob: {vad_prob}')
-            scenario(communication)
+        if vad_prob > config.THRESHOLD_VAD or speech_detected_counter > 0:
+            num_iter_reset_vad = config.NUM_ITER_RESET_VAD
+            if speech_detected_counter == 0:
+                speech_detected_counter = config.HOLD_COUNT
+
+            prob_true = get_proba(waveform)
+            print(f'Probability of AkylAi: {prob_true}')
+
+            if prob_true >= config.THRESHOLD_WW:
+
+                logger.info(f'__OY__! WW_prob: {prob_true}, VAD_prob: {vad_prob}')
+                scenario(communication)
+                break
+        else:
+            print('NO SPEECH')
+            if num_iter_reset_vad < 0:
+                num_iter_reset_vad = config.NUM_ITER_RESET_VAD
+                vad.reset_states()
+            else:
+                num_iter_reset_vad -= 1
+
+        if speech_detected_counter > 0:
+            speech_detected_counter -= 1
+
+
+
+
+if __name__ == "__main__":
+    click()
+    while True:
+        try:
+            main()
+        except ValueError as e:
+            logger.error(f"Handled ValueError: {e}")
+        except KeyboardInterrupt:
+            logger.info("Exiting program...")
             break
-    else:
-        print('NO SPEECH')
+        except Exception as e:
+            logger.critical(f"An unexpected error occurred: {e}")
+            break
 
-    if speech_detected_counter > 0:
-        speech_detected_counter -= 1
+
+
+
+
+
+
+
+    # sample_rate, data = read("./service_sounds/click.wav")
+    # communication.stop_stream()
+    # communication.start_stream(True)
+
+    # for i in range(0, len(data), communication.CHUNK):
+    #     communication.stream.write(data[i:i + communication.CHUNK].tobytes())
+    
+    # communication.stop_stream()
+    # communication.start_stream()

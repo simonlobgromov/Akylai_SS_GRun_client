@@ -1,13 +1,11 @@
 import torch
 import scipy.io.wavfile as wavfile
 from collections import deque
-from castom_logger import CustomLogger
-
-logger = CustomLogger()
 
 class Recording:
 
-    def __init__(self, config)->None:
+    def __init__(self, config, logger)->None:
+        self.logger = logger
         self.REC_BUFFER_SIZE = config.REC_BUFFER_SIZE
         self.MIN_NUM_CHUNKS = config.MIN_NUM_CHUNKS
         self.NUM_EMPTY_END_CHUNKS = config.NUM_EMPTY_END_CHUNKS
@@ -17,7 +15,7 @@ class Recording:
         self.file_created = False
 
 
-    def __call__(self, communication, vad_fun)->None:
+    def __call__(self, communication, vad)->None:
 
         buffer = deque(maxlen=self.REC_BUFFER_SIZE)
         audio = []
@@ -28,7 +26,8 @@ class Recording:
         tolerance = self.TOLERANCE
         skeep_iter = True # need more then 1 (may be)
 
-        logger.info('recorder is listening')
+        vad.reset_states()
+        self.logger.info('recorder is listening')
         while True:
             data = communication.stream.read(communication.CHUNK, exception_on_overflow=False)
             chunk = torch.frombuffer(data, dtype=torch.float32)
@@ -36,7 +35,7 @@ class Recording:
                 skeep_iter = False
                 continue
 
-            vad_proba = vad_fun(chunk)
+            vad_proba = vad.process_chunk(chunk)
 
             if start_critery:
                 audio.append(chunk)
@@ -59,13 +58,13 @@ class Recording:
                     if vad_proba > self.THRESHOLD_VAD:
                         start_critery = True
                         audio.extend(buffer)
-                        logger.info(f'#___START REC___ VAD_prob: {vad_proba} #')
+                        self.logger.info(f'#___START REC___ VAD_prob: {vad_proba} #')
 
                 else:
                     stop_critery = True
 
             if stop_critery:
-                logger.info(f'#___STOP REC___ VAD_prob: {vad_proba} #')
+                self.logger.info(f'#___STOP REC___ VAD_prob: {vad_proba} #')
                 break
 
 
@@ -73,9 +72,9 @@ class Recording:
             self.file_created = True
             path = self.REC_PATH
             waveform = torch.cat(audio)
-            logger.info('Start saving file')
+            self.logger.info('Start saving file')
             wavfile.write(path, communication.RATE, waveform.numpy())
-            logger.info('File saved')
+            self.logger.info('File saved')
         else:
-            logger.info('File not created!!')
+            self.logger.info('File not created!!')
             self.file_created = False

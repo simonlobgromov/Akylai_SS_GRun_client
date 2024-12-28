@@ -1,107 +1,269 @@
-2024-12-22 14:49:17,263.263 - CustomLogger - INFO - Start stream
-2024-12-22 14:49:17,268.268 - CustomLogger - INFO - START LISTENING
-2024-12-22 14:49:26,512.512 - CustomLogger - INFO - __OY__! WW_prob: 0.9728482961654663, VAD_prob: 0.5041502118110657
-2024-12-22 14:49:26,515.515 - CustomLogger - INFO - recorder is listening
-2024-12-22 14:49:29,204.204 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.7426393628120422 #
-2024-12-22 14:49:31,124.124 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.4895227253437042 #
-2024-12-22 14:49:31,129.129 - CustomLogger - INFO - Start saving file
-2024-12-22 14:49:31,131.131 - CustomLogger - INFO - File saved
-2024-12-22 14:49:31,132.132 - CustomLogger - INFO - Audio terminate
-2024-12-22 14:49:31,136.136 - CustomLogger - INFO - Start send_file()
-2024-12-22 14:52:14,637.637 - CustomLogger - INFO - End send_file(). File ressived
-2024-12-22 14:52:14,638.638 - CustomLogger - INFO - Start PLAY
-2024-12-22 14:57:45,579.579 - CustomLogger - INFO - Fun click()
-2024-12-22 14:57:47,855.855 - CustomLogger - INFO - Start stream
-2024-12-22 14:57:47,858.858 - CustomLogger - INFO - START LISTENING
-2024-12-22 14:57:58,219.219 - CustomLogger - INFO - __OY__! WW_prob: 0.959550678730011, VAD_prob: 0.8171401619911194
-2024-12-22 14:57:58,221.221 - CustomLogger - INFO - recorder is listening
-2024-12-22 14:57:58,403.403 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.7728657722473145 #
-2024-12-22 14:58:00,431.431 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.6537940502166748 #
-2024-12-22 14:58:00,432.432 - CustomLogger - INFO - Start saving file
-2024-12-22 14:58:00,434.434 - CustomLogger - INFO - File saved
-2024-12-22 14:58:00,434.434 - CustomLogger - INFO - Audio terminate
-2024-12-22 14:58:00,438.438 - CustomLogger - INFO - Start send_file()
-2024-12-22 15:00:13,058.058 - CustomLogger - INFO - End send_file(). File ressived
-2024-12-22 15:00:13,059.059 - CustomLogger - INFO - Start PLAY
-2024-12-22 15:01:36,324.324 - CustomLogger - INFO - Fun click()
-2024-12-22 15:01:38,599.599 - CustomLogger - INFO - Start stream
-2024-12-22 15:01:38,602.602 - CustomLogger - INFO - START LISTENING
-2024-12-22 15:08:26,536.536 - CustomLogger - INFO - __OY__! WW_prob: 0.9857608675956726, VAD_prob: 0.6295797228813171
-2024-12-22 15:08:26,538.538 - CustomLogger - INFO - recorder is listening
-2024-12-22 15:08:32,668.668 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.05220511555671692 #
-2024-12-22 15:12:25,790.790 - CustomLogger - INFO - Fun click()
-2024-12-22 15:12:28,067.067 - CustomLogger - INFO - Start stream
-2024-12-22 15:12:28,070.070 - CustomLogger - INFO - START LISTENING
-2024-12-22 15:13:01,232.232 - CustomLogger - INFO - __OY__! WW_prob: 0.9848089814186096, VAD_prob: 0.8473880887031555
-2024-12-22 15:13:01,235.235 - CustomLogger - INFO - recorder is listening
-2024-12-22 15:13:01,458.458 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.8138501048088074 #
-2024-12-22 15:13:03,284.284 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.15964804589748383 #
-2024-12-22 15:13:03,286.286 - CustomLogger - INFO - Start saving file
-2024-12-22 15:13:03,288.288 - CustomLogger - INFO - File saved
-2024-12-22 15:13:03,289.289 - CustomLogger - INFO - Audio terminate
-2024-12-22 15:13:03,293.293 - CustomLogger - INFO - Start send_file()
-2024-12-22 15:13:16,266.266 - CustomLogger - ERROR - gradio client ERROR: The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=True in launch().
-2024-12-22 15:13:16,267.267 - CustomLogger - INFO - End send_file(). File ressived
-2024-12-22 15:14:01,472.472 - CustomLogger - INFO - Fun click()
-2024-12-22 15:14:03,748.748 - CustomLogger - INFO - Start stream
-2024-12-22 15:14:03,751.751 - CustomLogger - INFO - START LISTENING
-2024-12-22 15:14:09,391.391 - CustomLogger - INFO - __OY__! WW_prob: 0.9830350875854492, VAD_prob: 0.7883503437042236
-2024-12-22 15:14:09,394.394 - CustomLogger - INFO - recorder is listening
-2024-12-22 15:14:09,564.564 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.7450556755065918 #
-2024-12-22 15:14:11,283.283 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.15977750718593597 #
-2024-12-22 15:14:11,284.284 - CustomLogger - INFO - Start saving file
-2024-12-22 15:14:11,286.286 - CustomLogger - INFO - File saved
-2024-12-22 15:14:11,286.286 - CustomLogger - INFO - Audio terminate
-2024-12-22 15:14:11,290.290 - CustomLogger - INFO - Start send_file()
-2024-12-22 15:14:23,444.444 - CustomLogger - ERROR - gradio client ERROR: The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=True in launch().
-2024-12-22 15:14:23,445.445 - CustomLogger - INFO - End send_file(). File ressived
-2024-12-22 15:14:53,451.451 - CustomLogger - INFO - Fun click()
-2024-12-22 15:14:55,727.727 - CustomLogger - INFO - Start stream
-2024-12-22 15:14:55,730.730 - CustomLogger - INFO - START LISTENING
-2024-12-22 15:15:00,361.361 - CustomLogger - INFO - __OY__! WW_prob: 0.9843681454658508, VAD_prob: 0.31800684332847595
-2024-12-22 15:15:00,364.364 - CustomLogger - INFO - recorder is listening
-2024-12-22 15:15:06,493.493 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.044426847249269485 #
-2024-12-22 15:15:06,494.494 - CustomLogger - INFO - File not created!!
-2024-12-22 15:15:06,494.494 - CustomLogger - INFO - Audio terminate
-2024-12-22 15:16:37,501.501 - CustomLogger - INFO - Fun click()
-2024-12-22 15:16:39,774.774 - CustomLogger - INFO - Start stream
-2024-12-22 15:16:39,777.777 - CustomLogger - INFO - START LISTENING
-2024-12-22 15:16:48,638.638 - CustomLogger - INFO - __OY__! WW_prob: 0.9704911112785339, VAD_prob: 0.7254547476768494
-2024-12-22 15:16:48,641.641 - CustomLogger - INFO - recorder is listening
-2024-12-22 15:16:48,849.849 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.7167490124702454 #
-2024-12-22 15:16:50,459.459 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.14438585937023163 #
-2024-12-22 15:16:50,460.460 - CustomLogger - INFO - Start saving file
-2024-12-22 15:16:50,462.462 - CustomLogger - INFO - File saved
-2024-12-22 15:16:50,462.462 - CustomLogger - INFO - Audio terminate
-2024-12-22 15:16:50,466.466 - CustomLogger - INFO - Start send_file()
-2024-12-22 15:17:04,275.275 - CustomLogger - ERROR - gradio client ERROR: The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=True in launch().
-2024-12-22 15:17:04,276.276 - CustomLogger - INFO - End send_file(). File ressived
-2024-12-22 15:19:09,853.853 - CustomLogger - INFO - Fun click()
-2024-12-22 15:19:12,128.128 - CustomLogger - INFO - Start stream
-2024-12-22 15:19:12,131.131 - CustomLogger - INFO - START LISTENING
-2024-12-22 15:19:19,865.865 - CustomLogger - INFO - __OY__! WW_prob: 0.9631841778755188, VAD_prob: 0.8151558041572571
-2024-12-22 15:19:19,868.868 - CustomLogger - INFO - recorder is listening
-2024-12-22 15:19:20,053.053 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.8007503151893616 #
-2024-12-22 15:19:25,436.436 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.13859398663043976 #
-2024-12-22 15:19:25,442.442 - CustomLogger - INFO - Start saving file
-2024-12-22 15:19:25,446.446 - CustomLogger - INFO - File saved
-2024-12-22 15:19:25,446.446 - CustomLogger - INFO - Audio terminate
-2024-12-22 15:19:25,450.450 - CustomLogger - INFO - Start send_file()
-2024-12-22 15:23:01,813.813 - CustomLogger - INFO - End send_file(). File ressived
-2024-12-22 15:23:01,814.814 - CustomLogger - INFO - Start PLAY
-2024-12-22 15:30:43,633.633 - CustomLogger - INFO - Fun click()
-2024-12-22 15:30:45,896.896 - CustomLogger - INFO - Start stream
-2024-12-22 15:30:45,901.901 - CustomLogger - INFO - START LISTENING
-2024-12-22 15:30:53,807.807 - CustomLogger - INFO - __OY__! WW_prob: 0.9653828144073486, VAD_prob: 0.5001435875892639
-2024-12-22 15:30:53,813.813 - CustomLogger - INFO - recorder is listening
-2024-12-22 15:30:55,619.619 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.8470792770385742 #
-2024-12-22 15:30:59,459.459 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.17461971938610077 #
-2024-12-22 15:30:59,464.464 - CustomLogger - INFO - Start saving file
-2024-12-22 15:30:59,467.467 - CustomLogger - INFO - File saved
-2024-12-22 15:30:59,468.468 - CustomLogger - INFO - Audio terminate
-2024-12-22 15:30:59,472.472 - CustomLogger - INFO - Start send_file()
-2024-12-22 15:33:09,860.860 - CustomLogger - INFO - End send_file(). File ressived
-2024-12-22 15:33:09,861.861 - CustomLogger - INFO - Start PLAY
-2024-12-22 15:33:45,098.098 - CustomLogger - INFO - Fun click()
-2024-12-22 15:33:47,354.354 - CustomLogger - INFO - Start stream
-2024-12-22 15:33:47,357.357 - CustomLogger - INFO - START LISTENING
+2024-12-27 17:27:46,601.601 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
+2024-12-27 17:27:46,606.606 - CustomLogger - INFO - VAD reset state
+2024-12-27 17:27:46,652.652 - CustomLogger - INFO - Play click()
+2024-12-27 17:27:47,930.930 - CustomLogger - INFO - Start stream
+2024-12-27 17:27:47,933.933 - CustomLogger - INFO - START LISTENING
+2024-12-27 17:27:55,656.656 - CustomLogger - INFO - __OY__! WW_prob: 0.9510366320610046, VAD_prob: 0.49341776967048645
+2024-12-27 17:27:55,659.659 - CustomLogger - INFO - VAD reset state
+2024-12-27 17:27:55,738.738 - CustomLogger - INFO - recorder is listening
+2024-12-27 17:28:01,781.781 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.022255493327975273 #
+2024-12-27 17:28:01,782.782 - CustomLogger - INFO - File not created!!
+2024-12-27 17:28:01,782.782 - CustomLogger - INFO - Audio terminate
+2024-12-27 17:28:01,880.880 - CustomLogger - INFO - Start stream
+2024-12-27 17:28:01,883.883 - CustomLogger - INFO - START LISTENING
+2024-12-27 17:28:13,022.022 - CustomLogger - INFO - VAD reset state
+2024-12-27 17:28:17,777.777 - CustomLogger - INFO - __OY__! WW_prob: 0.9626879692077637, VAD_prob: 0.34526756405830383
+2024-12-27 17:28:17,780.780 - CustomLogger - INFO - VAD reset state
+2024-12-27 17:28:17,806.806 - CustomLogger - INFO - recorder is listening
+2024-12-27 17:28:23,910.910 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.017850644886493683 #
+2024-12-27 17:28:23,910.910 - CustomLogger - INFO - File not created!!
+2024-12-27 17:28:23,911.911 - CustomLogger - INFO - Audio terminate
+2024-12-27 17:28:24,011.011 - CustomLogger - INFO - Start stream
+2024-12-27 17:28:24,014.014 - CustomLogger - INFO - START LISTENING
+2024-12-27 17:28:35,153.153 - CustomLogger - INFO - VAD reset state
+2024-12-27 17:28:45,313.313 - CustomLogger - INFO - VAD reset state
+2024-12-27 17:28:46,580.580 - CustomLogger - INFO - Exiting program...
+2024-12-27 17:45:54,081.081 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
+2024-12-27 17:45:54,082.082 - CustomLogger - INFO - VAD reset state
+2024-12-27 17:45:54,125.125 - CustomLogger - INFO - Play click()
+2024-12-27 17:45:55,397.397 - CustomLogger - INFO - Start stream
+2024-12-27 17:45:55,400.400 - CustomLogger - INFO - START LISTENING
+2024-12-27 17:46:03,234.234 - CustomLogger - INFO - __OY__! WW_prob: 0.9860144853591919, VAD_prob: 0.17604827880859375
+2024-12-27 17:46:03,237.237 - CustomLogger - INFO - VAD reset state
+2024-12-27 17:46:03,318.318 - CustomLogger - INFO - recorder is listening
+2024-12-27 17:46:05,519.519 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.967304527759552 #
+2024-12-27 17:46:09,280.280 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.07951271533966064 #
+2024-12-27 17:46:09,281.281 - CustomLogger - INFO - Start saving file
+2024-12-27 17:46:09,284.284 - CustomLogger - INFO - File saved
+2024-12-27 17:46:09,285.285 - CustomLogger - INFO - Audio terminate
+2024-12-27 17:46:09,289.289 - CustomLogger - INFO - Start send_file()
+2024-12-27 17:48:19,110.110 - CustomLogger - INFO - End send_file(). File ressived
+2024-12-27 17:48:19,110.110 - CustomLogger - INFO - Start PLAY
+2024-12-27 17:48:37,260.260 - CustomLogger - INFO - Start stream
+2024-12-27 17:48:37,263.263 - CustomLogger - INFO - START LISTENING
+2024-12-27 17:48:53,043.043 - CustomLogger - INFO - VAD reset state
+2024-12-27 17:48:56,202.202 - CustomLogger - INFO - __OY__! WW_prob: 0.9831595420837402, VAD_prob: 0.2562468945980072
+2024-12-27 17:48:56,205.205 - CustomLogger - INFO - VAD reset state
+2024-12-27 17:48:56,223.223 - CustomLogger - INFO - recorder is listening
+2024-12-27 17:49:02,321.321 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.01582455076277256 #
+2024-12-27 17:49:02,321.321 - CustomLogger - INFO - File not created!!
+2024-12-27 17:49:02,322.322 - CustomLogger - INFO - Audio terminate
+2024-12-27 17:49:02,421.421 - CustomLogger - INFO - Start stream
+2024-12-27 17:49:02,424.424 - CustomLogger - INFO - START LISTENING
+2024-12-27 17:49:08,107.107 - CustomLogger - INFO - Exiting program...
+2024-12-27 18:18:31,631.631 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
+2024-12-27 18:18:31,632.632 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:18:31,676.676 - CustomLogger - INFO - Play click()
+2024-12-27 18:18:32,949.949 - CustomLogger - INFO - Start stream
+2024-12-27 18:18:32,952.952 - CustomLogger - INFO - START LISTENING
+2024-12-27 18:18:41,590.590 - CustomLogger - INFO - __OY__! WW_prob: 0.9817852973937988, VAD_prob: 0.028984660282731056
+2024-12-27 18:18:41,593.593 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:18:41,677.677 - CustomLogger - INFO - recorder is listening
+2024-12-27 18:18:47,716.716 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.023584594950079918 #
+2024-12-27 18:18:47,717.717 - CustomLogger - INFO - File not created!!
+2024-12-27 18:18:47,717.717 - CustomLogger - INFO - Audio terminate
+2024-12-27 18:18:47,815.815 - CustomLogger - INFO - Start stream
+2024-12-27 18:18:47,818.818 - CustomLogger - INFO - START LISTENING
+2024-12-27 18:18:58,955.955 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:19:12,235.235 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:19:24,509.509 - CustomLogger - INFO - __OY__! WW_prob: 0.9558846950531006, VAD_prob: 0.3709157407283783
+2024-12-27 18:19:24,512.512 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:19:24,580.580 - CustomLogger - INFO - recorder is listening
+2024-12-27 18:19:30,635.635 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.02131222002208233 #
+2024-12-27 18:19:30,635.635 - CustomLogger - INFO - File not created!!
+2024-12-27 18:19:30,636.636 - CustomLogger - INFO - Audio terminate
+2024-12-27 18:19:30,737.737 - CustomLogger - INFO - Start stream
+2024-12-27 18:19:30,740.740 - CustomLogger - INFO - START LISTENING
+2024-12-27 18:19:41,878.878 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:19:50,663.663 - CustomLogger - INFO - Exiting program...
+2024-12-27 18:25:03,024.024 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
+2024-12-27 18:25:03,025.025 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:25:03,068.068 - CustomLogger - INFO - Play click()
+2024-12-27 18:25:04,341.341 - CustomLogger - INFO - Start stream
+2024-12-27 18:25:04,344.344 - CustomLogger - INFO - START LISTENING
+2024-12-27 18:25:10,181.181 - CustomLogger - INFO - __OY__! WW_prob: 0.9715688228607178, VAD_prob: 0.043114569038152695
+2024-12-27 18:25:10,183.183 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:25:10,254.254 - CustomLogger - INFO - recorder is listening
+2024-12-27 18:25:16,314.314 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.021488020196557045 #
+2024-12-27 18:25:16,315.315 - CustomLogger - INFO - File not created!!
+2024-12-27 18:25:16,315.315 - CustomLogger - INFO - Audio terminate
+2024-12-27 18:25:16,414.414 - CustomLogger - INFO - Start stream
+2024-12-27 18:25:16,417.417 - CustomLogger - INFO - START LISTENING
+2024-12-27 18:25:26,950.950 - CustomLogger - INFO - __OY__! WW_prob: 0.9817138910293579, VAD_prob: 0.35224175453186035
+2024-12-27 18:25:26,953.953 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:25:27,031.031 - CustomLogger - INFO - recorder is listening
+2024-12-27 18:25:29,153.153 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.9697830677032471 #
+2024-12-27 18:25:32,436.436 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.07390737533569336 #
+2024-12-27 18:25:32,439.439 - CustomLogger - INFO - Start saving file
+2024-12-27 18:25:32,441.441 - CustomLogger - INFO - File saved
+2024-12-27 18:25:32,442.442 - CustomLogger - INFO - Audio terminate
+2024-12-27 18:25:32,446.446 - CustomLogger - INFO - Start send_file()
+2024-12-27 18:27:11,147.147 - CustomLogger - INFO - End send_file(). File ressived
+2024-12-27 18:27:11,158.158 - CustomLogger - INFO - Start PLAY
+2024-12-27 18:27:25,556.556 - CustomLogger - INFO - Start stream
+2024-12-27 18:27:25,559.559 - CustomLogger - INFO - START LISTENING
+2024-12-27 18:27:35,291.291 - CustomLogger - INFO - __OY__! WW_prob: 0.9549081325531006, VAD_prob: 0.34034013748168945
+2024-12-27 18:27:35,294.294 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:27:35,364.364 - CustomLogger - INFO - recorder is listening
+2024-12-27 18:27:41,417.417 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.03991728648543358 #
+2024-12-27 18:27:41,418.418 - CustomLogger - INFO - File not created!!
+2024-12-27 18:27:41,418.418 - CustomLogger - INFO - Audio terminate
+2024-12-27 18:27:41,517.517 - CustomLogger - INFO - Start stream
+2024-12-27 18:27:41,520.520 - CustomLogger - INFO - START LISTENING
+2024-12-27 18:27:52,658.658 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:28:02,818.818 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:28:12,979.979 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:28:15,605.605 - CustomLogger - INFO - Exiting program...
+2024-12-27 18:30:59,439.439 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
+2024-12-27 18:30:59,440.440 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:30:59,485.485 - CustomLogger - INFO - Play click()
+2024-12-27 18:31:00,758.758 - CustomLogger - INFO - Start stream
+2024-12-27 18:31:00,761.761 - CustomLogger - INFO - START LISTENING
+2024-12-27 18:31:05,803.803 - CustomLogger - INFO - __OY__! WW_prob: 0.974888801574707, VAD_prob: 0.019536202773451805
+2024-12-27 18:31:05,806.806 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:31:05,871.871 - CustomLogger - INFO - recorder is listening
+2024-12-27 18:31:11,927.927 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.020568575710058212 #
+2024-12-27 18:31:11,928.928 - CustomLogger - INFO - File not created!!
+2024-12-27 18:31:11,929.929 - CustomLogger - INFO - Audio terminate
+2024-12-27 18:31:12,027.027 - CustomLogger - INFO - Start stream
+2024-12-27 18:31:12,030.030 - CustomLogger - INFO - START LISTENING
+2024-12-27 18:31:22,166.166 - CustomLogger - INFO - __OY__! WW_prob: 0.9858385920524597, VAD_prob: 0.4118630886077881
+2024-12-27 18:31:22,168.168 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:31:22,246.246 - CustomLogger - INFO - recorder is listening
+2024-12-27 18:31:23,488.488 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.8858153223991394 #
+2024-12-27 18:31:26,134.134 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.0698169395327568 #
+2024-12-27 18:31:26,135.135 - CustomLogger - INFO - Start saving file
+2024-12-27 18:31:26,137.137 - CustomLogger - INFO - File saved
+2024-12-27 18:31:26,138.138 - CustomLogger - INFO - Audio terminate
+2024-12-27 18:31:26,142.142 - CustomLogger - INFO - Start send_file()
+2024-12-27 18:32:38,928.928 - CustomLogger - INFO - End send_file(). File ressived
+2024-12-27 18:32:38,939.939 - CustomLogger - INFO - Start PLAY
+2024-12-27 18:32:47,586.586 - CustomLogger - INFO - Start stream
+2024-12-27 18:32:47,590.590 - CustomLogger - INFO - START LISTENING
+2024-12-27 18:32:51,802.802 - CustomLogger - INFO - __OY__! WW_prob: 0.9738855361938477, VAD_prob: 0.33029577136039734
+2024-12-27 18:32:51,804.804 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:32:51,843.843 - CustomLogger - INFO - recorder is listening
+2024-12-27 18:32:57,927.927 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.0091274818405509 #
+2024-12-27 18:32:57,928.928 - CustomLogger - INFO - File not created!!
+2024-12-27 18:32:57,928.928 - CustomLogger - INFO - Audio terminate
+2024-12-27 18:32:58,028.028 - CustomLogger - INFO - Start stream
+2024-12-27 18:32:58,031.031 - CustomLogger - INFO - START LISTENING
+2024-12-27 18:33:35,170.170 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:33:38,076.076 - CustomLogger - INFO - Exiting program...
+2024-12-27 18:41:05,422.422 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
+2024-12-27 18:41:05,428.428 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:41:05,474.474 - CustomLogger - INFO - Play click()
+2024-12-27 18:41:06,753.753 - CustomLogger - INFO - Start stream
+2024-12-27 18:41:06,758.758 - CustomLogger - INFO - START LISTENING
+2024-12-27 18:41:19,445.445 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:41:43,205.205 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:41:55,319.319 - CustomLogger - INFO - __OY__! WW_prob: 0.9631585478782654, VAD_prob: 0.20120210945606232
+2024-12-27 18:41:55,325.325 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:41:55,384.384 - CustomLogger - INFO - recorder is listening
+2024-12-27 18:41:57,445.445 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.8355135321617126 #
+2024-12-27 18:42:00,084.084 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.004033359698951244 #
+2024-12-27 18:42:00,090.090 - CustomLogger - INFO - Start saving file
+2024-12-27 18:42:00,092.092 - CustomLogger - INFO - File saved
+2024-12-27 18:42:00,093.093 - CustomLogger - INFO - Audio terminate
+2024-12-27 18:42:00,097.097 - CustomLogger - INFO - Start send_file()
+2024-12-27 18:42:19,241.241 - CustomLogger - INFO - End send_file(). File ressived
+2024-12-27 18:42:19,251.251 - CustomLogger - INFO - Start PLAY
+2024-12-27 18:42:23,400.400 - CustomLogger - INFO - Start stream
+2024-12-27 18:42:23,403.403 - CustomLogger - INFO - START LISTENING
+2024-12-27 18:42:34,540.540 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:42:36,417.417 - CustomLogger - INFO - __OY__! WW_prob: 0.9624224901199341, VAD_prob: 0.05502127483487129
+2024-12-27 18:42:36,423.423 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:42:36,432.432 - CustomLogger - INFO - recorder is listening
+2024-12-27 18:42:37,341.341 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.8350312113761902 #
+2024-12-27 18:42:40,540.540 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.0006032657693140209 #
+2024-12-27 18:42:40,541.541 - CustomLogger - INFO - Start saving file
+2024-12-27 18:42:40,544.544 - CustomLogger - INFO - File saved
+2024-12-27 18:42:40,544.544 - CustomLogger - INFO - Audio terminate
+2024-12-27 18:42:40,549.549 - CustomLogger - INFO - Start send_file()
+2024-12-27 18:43:00,444.444 - CustomLogger - INFO - End send_file(). File ressived
+2024-12-27 18:43:00,455.455 - CustomLogger - INFO - Start PLAY
+2024-12-27 18:43:14,103.103 - CustomLogger - INFO - Start stream
+2024-12-27 18:43:14,106.106 - CustomLogger - INFO - START LISTENING
+2024-12-27 18:43:25,243.243 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:43:31,438.438 - CustomLogger - INFO - __OY__! WW_prob: 0.9578874111175537, VAD_prob: 0.3600217401981354
+2024-12-27 18:43:31,443.443 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:43:31,474.474 - CustomLogger - INFO - recorder is listening
+2024-12-27 18:43:32,523.523 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.9943194389343262 #
+2024-12-27 18:43:35,483.483 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.02778526581823826 #
+2024-12-27 18:43:35,484.484 - CustomLogger - INFO - Start saving file
+2024-12-27 18:43:35,486.486 - CustomLogger - INFO - File saved
+2024-12-27 18:43:35,487.487 - CustomLogger - INFO - Audio terminate
+2024-12-27 18:43:35,491.491 - CustomLogger - INFO - Start send_file()
+2024-12-27 18:43:47,143.143 - CustomLogger - INFO - End send_file(). File ressived
+2024-12-27 18:43:47,154.154 - CustomLogger - INFO - Start PLAY
+2024-12-27 18:43:54,677.677 - CustomLogger - INFO - Start stream
+2024-12-27 18:43:54,680.680 - CustomLogger - INFO - START LISTENING
+2024-12-27 18:44:02,571.571 - CustomLogger - INFO - __OY__! WW_prob: 0.9793004393577576, VAD_prob: 0.1989900916814804
+2024-12-27 18:44:02,577.577 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:44:02,633.633 - CustomLogger - INFO - recorder is listening
+2024-12-27 18:44:08,698.698 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.02107430435717106 #
+2024-12-27 18:44:08,699.699 - CustomLogger - INFO - File not created!!
+2024-12-27 18:44:08,699.699 - CustomLogger - INFO - Audio terminate
+2024-12-27 18:44:08,796.796 - CustomLogger - INFO - Start stream
+2024-12-27 18:44:08,799.799 - CustomLogger - INFO - START LISTENING
+2024-12-27 18:44:13,250.250 - CustomLogger - INFO - __OY__! WW_prob: 0.9859069585800171, VAD_prob: 0.6916739344596863
+2024-12-27 18:44:13,256.256 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:44:13,302.302 - CustomLogger - INFO - recorder is listening
+2024-12-27 18:44:19,385.385 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.02156832069158554 #
+2024-12-27 18:44:19,385.385 - CustomLogger - INFO - File not created!!
+2024-12-27 18:44:19,386.386 - CustomLogger - INFO - Audio terminate
+2024-12-27 18:44:19,485.485 - CustomLogger - INFO - Start stream
+2024-12-27 18:44:19,488.488 - CustomLogger - INFO - START LISTENING
+2024-12-27 18:44:25,698.698 - CustomLogger - INFO - __OY__! WW_prob: 0.9859806299209595, VAD_prob: 0.4320087432861328
+2024-12-27 18:44:25,704.704 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:44:25,762.762 - CustomLogger - INFO - recorder is listening
+2024-12-27 18:44:26,945.945 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.9510226249694824 #
+2024-12-27 18:44:29,505.505 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.05999630689620972 #
+2024-12-27 18:44:29,506.506 - CustomLogger - INFO - Start saving file
+2024-12-27 18:44:29,508.508 - CustomLogger - INFO - File saved
+2024-12-27 18:44:29,509.509 - CustomLogger - INFO - Audio terminate
+2024-12-27 18:44:29,513.513 - CustomLogger - INFO - Start send_file()
+2024-12-27 18:44:50,191.191 - CustomLogger - INFO - End send_file(). File ressived
+2024-12-27 18:44:50,202.202 - CustomLogger - INFO - Start PLAY
+2024-12-27 18:45:07,978.978 - CustomLogger - INFO - Start stream
+2024-12-27 18:45:07,980.980 - CustomLogger - INFO - START LISTENING
+2024-12-27 18:45:19,118.118 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:45:29,278.278 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:45:39,439.439 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:45:49,603.603 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:45:59,766.766 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:46:09,928.928 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:46:31,245.245 - CustomLogger - INFO - __OY__! WW_prob: 0.9859684705734253, VAD_prob: 0.3457602560520172
+2024-12-27 18:46:31,247.247 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:46:31,355.355 - CustomLogger - INFO - recorder is listening
+2024-12-27 18:46:32,172.172 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.8715295791625977 #
+2024-12-27 18:46:35,132.132 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.04949789121747017 #
+2024-12-27 18:46:35,133.133 - CustomLogger - INFO - Start saving file
+2024-12-27 18:46:35,135.135 - CustomLogger - INFO - File saved
+2024-12-27 18:46:35,136.136 - CustomLogger - INFO - Audio terminate
+2024-12-27 18:46:35,140.140 - CustomLogger - INFO - Start send_file()
+2024-12-27 18:46:44,540.540 - CustomLogger - INFO - End send_file(). File ressived
+2024-12-27 18:46:44,572.572 - CustomLogger - INFO - Start PLAY
+2024-12-27 18:46:46,719.719 - CustomLogger - INFO - Start stream
+2024-12-27 18:46:46,722.722 - CustomLogger - INFO - START LISTENING
+2024-12-27 18:46:57,864.864 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:47:07,903.903 - CustomLogger - INFO - __OY__! WW_prob: 0.9758886694908142, VAD_prob: 0.20413823425769806
+2024-12-27 18:47:07,908.908 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:47:07,957.957 - CustomLogger - INFO - recorder is listening
+2024-12-27 18:47:14,032.032 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.01507945079356432 #
+2024-12-27 18:47:14,033.033 - CustomLogger - INFO - File not created!!
+2024-12-27 18:47:14,033.033 - CustomLogger - INFO - Audio terminate
+2024-12-27 18:47:14,133.133 - CustomLogger - INFO - Start stream
+2024-12-27 18:47:14,136.136 - CustomLogger - INFO - START LISTENING
+2024-12-27 18:47:25,277.277 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:47:40,640.640 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:47:50,802.802 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:48:00,962.962 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:48:11,123.123 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:48:21,283.283 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:48:31,443.443 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:48:41,601.601 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:48:51,764.764 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:49:01,924.924 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:49:12,084.084 - CustomLogger - INFO - VAD reset state
+2024-12-27 18:49:22,247.247 - CustomLogger - INFO - VAD reset state
