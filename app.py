@@ -15,8 +15,9 @@ from config import Config
 from castom_logger import CustomLogger
 
 
-HF_TOKEN = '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'
+HF_TOKEN = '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'
 client = Client("the-cramer-project/AkylAI_assistant", hf_token=HF_TOKEN)
+# client = Client("the-cramer-project/AkylAI_Japanese_Assistant", hf_token=HF_TOKEN)
 
 config = Config()
 logger = CustomLogger()
