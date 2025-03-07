@@ -41,7 +41,7 @@ class Config:
     MIN_NUM_CHUNKS = int(min_time * RATE / CHUNK)
     NUM_EMPTY_END_CHUNKS: int = 20
     TOLERANCE: int = 3
-    REC_PATH: str = './recorder/recording.wav'
+    # REC_PATH: str = './recorder/recording.wav'
     VAD_model_path: str = './VAD_model/silero_vad_old_1280.jit'  # './VAD_model/silero_vad_16k_op15.onnx'
 
 

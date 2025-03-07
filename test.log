@@ -175,3 +175,121 @@
 2024-12-27 23:00:20,781.781 - CustomLogger - INFO - Start stream
 2024-12-27 23:00:20,989.989 - CustomLogger - INFO - START LISTENING
 2024-12-27 23:00:26,538.538 - CustomLogger - INFO - Exiting program...
+2025-03-07 21:57:36,654.654 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
+2025-03-07 21:57:36,655.655 - CustomLogger - INFO - VAD reset state
+2025-03-07 21:57:37,018.018 - CustomLogger - INFO - Start stream
+2025-03-07 21:57:41,433.433 - CustomLogger - INFO - START LISTENING
+2025-03-07 21:57:49,550.550 - CustomLogger - INFO - __OY__! WW_prob: 0.9747440218925476, VAD_prob: 0.46365079283714294
+2025-03-07 21:57:49,551.551 - CustomLogger - INFO - VAD reset state
+2025-03-07 21:57:49,582.582 - CustomLogger - INFO - recorder is listening
+2025-03-07 21:57:50,983.983 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.8632023334503174 #
+2025-03-07 21:57:53,062.062 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.012848825193941593 #
+2025-03-07 21:57:53,063.063 - CustomLogger - INFO - Start saving file
+2025-03-07 21:57:53,065.065 - CustomLogger - INFO - File saved
+2025-03-07 21:57:53,066.066 - CustomLogger - INFO - Audio terminate
+2025-03-07 21:57:53,200.200 - CustomLogger - INFO - Start stream
+2025-03-07 21:57:53,352.352 - CustomLogger - INFO - START LISTENING
+2025-03-07 21:57:56,661.661 - CustomLogger - INFO - Exiting program...
+2025-03-07 23:34:10,190.190 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
+2025-03-07 23:34:10,191.191 - CustomLogger - INFO - VAD reset state
+2025-03-07 23:34:10,469.469 - CustomLogger - INFO - Start stream
+2025-03-07 23:34:10,668.668 - CustomLogger - INFO - START LISTENING
+2025-03-07 23:34:18,794.794 - CustomLogger - INFO - __OY__! WW_prob: 0.9940162897109985, VAD_prob: 0.06550770998001099
+2025-03-07 23:34:18,797.797 - CustomLogger - INFO - VAD reset state
+2025-03-07 23:34:18,835.835 - CustomLogger - INFO - recorder is listening
+2025-03-07 23:34:20,225.225 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.7771599888801575 #
+2025-03-07 23:34:23,906.906 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.003648371435701847 #
+2025-03-07 23:34:23,907.907 - CustomLogger - INFO - File created
+2025-03-07 23:34:23,909.909 - CustomLogger - INFO - Audio prepared for sending
+2025-03-07 23:34:23,909.909 - CustomLogger - INFO - Audio terminate
+2025-03-07 23:34:24,048.048 - CustomLogger - INFO - Start stream
+2025-03-07 23:34:24,336.336 - CustomLogger - INFO - START LISTENING
+2025-03-07 23:34:33,164.164 - CustomLogger - INFO - Exiting program...
+2025-03-07 23:35:44,099.099 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
+2025-03-07 23:35:44,100.100 - CustomLogger - INFO - VAD reset state
+2025-03-07 23:35:44,278.278 - CustomLogger - INFO - Start stream
+2025-03-07 23:35:44,470.470 - CustomLogger - INFO - START LISTENING
+2025-03-07 23:35:50,027.027 - CustomLogger - INFO - __OY__! WW_prob: 0.9881491661071777, VAD_prob: 0.43961748480796814
+2025-03-07 23:35:50,030.030 - CustomLogger - INFO - VAD reset state
+2025-03-07 23:35:50,056.056 - CustomLogger - INFO - recorder is listening
+2025-03-07 23:35:51,702.702 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.7321326732635498 #
+2025-03-07 23:35:55,463.463 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.014618158340454102 #
+2025-03-07 23:35:55,463.463 - CustomLogger - INFO - File created
+2025-03-07 23:35:55,464.464 - CustomLogger - INFO - Audio prepared for sending
+2025-03-07 23:35:55,465.465 - CustomLogger - INFO - Audio terminate
+2025-03-07 23:35:55,598.598 - CustomLogger - INFO - Start stream
+2025-03-07 23:35:55,753.753 - CustomLogger - INFO - START LISTENING
+2025-03-07 23:35:58,986.986 - CustomLogger - INFO - Exiting program...
+2025-03-08 00:48:12,510.510 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
+2025-03-08 00:48:12,511.511 - CustomLogger - INFO - VAD reset state
+2025-03-08 00:48:12,892.892 - CustomLogger - INFO - Start stream
+2025-03-08 00:48:13,726.726 - CustomLogger - INFO - START LISTENING
+2025-03-08 00:48:20,866.866 - CustomLogger - INFO - __OY__! WW_prob: 0.9672408103942871, VAD_prob: 0.2576691210269928
+2025-03-08 00:48:20,869.869 - CustomLogger - INFO - VAD reset state
+2025-03-08 00:48:20,898.898 - CustomLogger - INFO - recorder is listening
+2025-03-08 00:48:27,022.022 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.014308176934719086 #
+2025-03-08 00:48:27,022.022 - CustomLogger - INFO - File not created!!
+2025-03-08 00:48:27,022.022 - CustomLogger - INFO - Audio terminate
+2025-03-08 00:48:27,160.160 - CustomLogger - INFO - Start stream
+2025-03-08 00:48:27,349.349 - CustomLogger - INFO - START LISTENING
+2025-03-08 00:48:34,265.265 - CustomLogger - INFO - __OY__! WW_prob: 0.9611853957176208, VAD_prob: 0.730656087398529
+2025-03-08 00:48:34,267.267 - CustomLogger - INFO - VAD reset state
+2025-03-08 00:48:34,557.557 - CustomLogger - INFO - recorder is listening
+2025-03-08 00:48:35,703.703 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.7911686301231384 #
+2025-03-08 00:48:38,985.985 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.006096211727708578 #
+2025-03-08 00:48:38,985.985 - CustomLogger - INFO - File created
+2025-03-08 00:48:38,986.986 - CustomLogger - INFO - Audio prepared for sending
+2025-03-08 00:48:39,052.052 - CustomLogger - INFO - Audio terminate
+2025-03-08 00:48:39,192.192 - CustomLogger - INFO - Start stream
+2025-03-08 00:48:39,353.353 - CustomLogger - INFO - START LISTENING
+2025-03-08 00:48:46,509.509 - CustomLogger - INFO - __OY__! WW_prob: 0.9699513912200928, VAD_prob: 0.34914568066596985
+2025-03-08 00:48:46,509.509 - CustomLogger - INFO - VAD reset state
+2025-03-08 00:48:46,530.530 - CustomLogger - INFO - recorder is listening
+2025-03-08 00:48:48,347.347 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.8952286839485168 #
+2025-03-08 00:48:52,507.507 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.0030255739111453295 #
+2025-03-08 00:48:52,507.507 - CustomLogger - INFO - File created
+2025-03-08 00:48:52,507.507 - CustomLogger - INFO - Audio prepared for sending
+2025-03-08 00:48:52,520.520 - CustomLogger - INFO - Audio terminate
+2025-03-08 00:48:52,656.656 - CustomLogger - INFO - Start stream
+2025-03-08 00:48:52,808.808 - CustomLogger - INFO - START LISTENING
+2025-03-08 00:48:58,048.048 - CustomLogger - INFO - __OY__! WW_prob: 0.9602187275886536, VAD_prob: 0.23084120452404022
+2025-03-08 00:48:58,048.048 - CustomLogger - INFO - VAD reset state
+2025-03-08 00:48:58,085.085 - CustomLogger - INFO - recorder is listening
+2025-03-08 00:48:59,160.160 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.7023747563362122 #
+2025-03-08 00:49:02,363.363 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.004894652869552374 #
+2025-03-08 00:49:02,363.363 - CustomLogger - INFO - File created
+2025-03-08 00:49:02,364.364 - CustomLogger - INFO - Audio prepared for sending
+2025-03-08 00:49:02,371.371 - CustomLogger - INFO - Audio terminate
+2025-03-08 00:49:02,508.508 - CustomLogger - INFO - Start stream
+2025-03-08 00:49:02,653.653 - CustomLogger - INFO - START LISTENING
+2025-03-08 00:49:03,909.909 - CustomLogger - INFO - Exiting program...
+2025-03-08 00:55:42,538.538 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
+2025-03-08 00:55:42,539.539 - CustomLogger - INFO - VAD reset state
+2025-03-08 00:55:42,727.727 - CustomLogger - INFO - Start stream
+2025-03-08 00:55:43,435.435 - CustomLogger - INFO - START LISTENING
+2025-03-08 00:55:52,646.646 - CustomLogger - INFO - __OY__! WW_prob: 0.9821892380714417, VAD_prob: 0.1434154063463211
+2025-03-08 00:55:52,647.647 - CustomLogger - INFO - VAD reset state
+2025-03-08 00:55:52,682.682 - CustomLogger - INFO - recorder is listening
+2025-03-08 00:55:54,161.161 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.7358292937278748 #
+2025-03-08 00:55:57,760.760 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.0022996326442807913 #
+2025-03-08 00:55:57,760.760 - CustomLogger - INFO - File created
+2025-03-08 00:55:57,761.761 - CustomLogger - INFO - Audio prepared for sending
+2025-03-08 00:55:57,909.909 - CustomLogger - INFO - Audio terminate
+2025-03-08 00:55:58,051.051 - CustomLogger - INFO - Start stream
+2025-03-08 00:55:58,218.218 - CustomLogger - INFO - START LISTENING
+2025-03-08 00:56:00,168.168 - CustomLogger - INFO - Exiting program...
+2025-03-08 01:00:02,042.042 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
+2025-03-08 01:00:02,043.043 - CustomLogger - INFO - VAD reset state
+2025-03-08 01:00:02,345.345 - CustomLogger - INFO - Start stream
+2025-03-08 01:00:03,159.159 - CustomLogger - INFO - START LISTENING
+2025-03-08 01:00:08,153.153 - CustomLogger - INFO - __OY__! WW_prob: 0.9778383374214172, VAD_prob: 0.08143502473831177
+2025-03-08 01:00:08,154.154 - CustomLogger - INFO - VAD reset state
+2025-03-08 01:00:08,179.179 - CustomLogger - INFO - recorder is listening
+2025-03-08 01:00:09,430.430 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.9587592482566833 #
+2025-03-08 01:00:12,710.710 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.004572346340864897 #
+2025-03-08 01:00:12,710.710 - CustomLogger - INFO - File created
+2025-03-08 01:00:12,711.711 - CustomLogger - INFO - Audio prepared for sending
+2025-03-08 01:01:34,303.303 - CustomLogger - INFO - Audio terminate
+2025-03-08 01:01:34,530.530 - CustomLogger - INFO - Start stream
+2025-03-08 01:01:34,759.759 - CustomLogger - INFO - START LISTENING
+2025-03-08 01:01:37,612.612 - CustomLogger - INFO - Exiting program...

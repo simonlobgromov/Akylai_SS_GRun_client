@@ -2,8 +2,8 @@ PyAudio==0.2.14
 torch
 torchaudio
 numpy==1.26.4
-pillow 
-gradio_client
+pillow # why?
 scipy
 geocoder
 opencv-python
+requests

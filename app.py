@@ -8,16 +8,12 @@ from recorder.record import Recording
 from animation.gif import Animate
 import threading
 import subprocess
-from gradio_client import Client, file
 from settings_info_device.about_me import get_json_info
 from settings_info_device.make_settings import MakeSettings
 from config import Config
 from castom_logger import CustomLogger
 
 
-HF_TOKEN = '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'
-client = Client("the-cramer-project/AkylAI_assistant", hf_token=HF_TOKEN)
-# client = Client("the-cramer-project/AkylAI_Japanese_Assistant", hf_token=HF_TOKEN)
 
 config = Config()
 logger = CustomLogger()
@@ -37,20 +33,22 @@ def click()->None:
 
 def send_file()->tuple:
 
-    logger.info('Start send_file()')
-    animate.set_task('sending')
-    try:
-        result = client.predict(
-            audio_path=file(config.REC_PATH),
-            speaking_rate=0.8,
-            json_input=file('./settings_info_device/device_info.json'),
-            api_name="/process_audio"
-        )
-    except Exception as e:
-        logger.error(f"gradio client ERROR: {str(e)}")
+    # logger.info('Start send_file()')
+    # animate.set_task('sending')
+    # try:
+    #     result = client.predict(
+    #         audio_path=file(config.REC_PATH),
+    #         speaking_rate=0.8,
+    #         json_input=file('./settings_info_device/device_info.json'),
+    #         api_name="/process_audio"
+    #     )
+    # except Exception as e:
+    #     logger.error(f"gradio client ERROR: {str(e)}")
 
-    logger.info('End send_file(). File ressived')
-    return result
+    # logger.info('End send_file(). File ressived')
+    # return result
+    pass
+
 
 def scenario(communication):
 
@@ -178,20 +176,3 @@ if __name__ == "__main__":
         except Exception as e:
             logger.critical(f"An unexpected error occurred: {e}")
             break
-
-
-
-
-
-
-
-
-    # sample_rate, data = read("./service_sounds/click.wav")
-    # communication.stop_stream()
-    # communication.start_stream(True)
-
-    # for i in range(0, len(data), communication.CHUNK):
-    #     communication.stream.write(data[i:i + communication.CHUNK].tobytes())
-    
-    # communication.stop_stream()
-    # communication.start_stream()

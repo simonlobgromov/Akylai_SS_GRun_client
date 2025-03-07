@@ -1,6 +1,8 @@
 import torch
-import scipy.io.wavfile as wavfile
+# import scipy.io.wavfile as wavfile
 from collections import deque
+import io
+import wave
 
 class Recording:
 
@@ -11,11 +13,10 @@ class Recording:
         self.NUM_EMPTY_END_CHUNKS = config.NUM_EMPTY_END_CHUNKS
         self.TOLERANCE = config.TOLERANCE
         self.THRESHOLD_VAD = config.THRESHOLD_VAD
-        self.REC_PATH = config.REC_PATH
-        self.file_created = False
+        # self.REC_PATH = config.REC_PATH
 
 
-    def __call__(self, communication, vad)->None:
+    def __call__(self, communication, vad)->bytes:
 
         buffer = deque(maxlen=self.REC_BUFFER_SIZE)
         audio = []
@@ -29,8 +30,8 @@ class Recording:
         vad.reset_states()
         self.logger.info('recorder is listening')
         while True:
-            data = communication.stream.read(communication.CHUNK, exception_on_overflow=False)
-            chunk = torch.frombuffer(data, dtype=torch.float32)
+            chunk_bytes = communication.stream.read(communication.CHUNK, exception_on_overflow=False)
+            chunk = torch.frombuffer(chunk_bytes, dtype=torch.float32)
             if skeep_iter:
                 skeep_iter = False
                 continue
@@ -38,7 +39,7 @@ class Recording:
             vad_proba = vad.process_chunk(chunk)
 
             if start_critery:
-                audio.append(chunk)
+                audio.append(chunk_bytes)
                 if vad_proba <= self.THRESHOLD_VAD:
                     tolerance = self.TOLERANCE
                     if num_empty_end_chunks > 0:
@@ -52,7 +53,7 @@ class Recording:
                         num_empty_end_chunks = self.NUM_EMPTY_END_CHUNKS
                 
             else:
-                buffer.append(chunk)
+                buffer.append(chunk_bytes)
                 if min_num_chunks > 0:
                     min_num_chunks -= 1
                     if vad_proba > self.THRESHOLD_VAD:
@@ -69,12 +70,27 @@ class Recording:
 
 
         if len(audio) > 10: # add into CONFIG !!!
-            self.file_created = True
-            path = self.REC_PATH
-            waveform = torch.cat(audio)
-            self.logger.info('Start saving file')
-            wavfile.write(path, communication.RATE, waveform.numpy())
-            self.logger.info('File saved')
+            self.logger.info('File created')
+
+            buffer_res = io.BytesIO()
+            with wave.open(buffer_res, 'wb') as wf:
+                wf.setnchannels(communication.CHANNELS)
+                wf.setsampwidth(communication.audio.get_sample_size(communication.FORMAT))
+                wf.setframerate(communication.RATE)
+                audio_binary = b''.join(audio)
+                wf.writeframes(audio_binary)
+            
+            buffer_res.seek(0)
+            wav_bytes = buffer_res.getvalue()
+            
+            self.logger.info('Audio prepared for sending')
+            return wav_bytes
+
+            # path = self.REC_PATH
+            # waveform = torch.cat(audio)
+            # self.logger.info('Start saving file')
+            # wavfile.write(path, communication.RATE, waveform.numpy())
+            
         else:
             self.logger.info('File not created!!')
-            self.file_created = False
+            return None

@@ -5,9 +5,10 @@ from collections import deque
 from wake_model.model import get_proba
 from VAD_model.vad import SileroVAD  # speech_detection
 from recorder.record import Recording
-from animation.gif import animate
 from config import Config
 from castom_logger import CustomLogger
+import requests
+import json # only demo
 
 
 config = Config()
@@ -17,8 +18,31 @@ vad = SileroVAD(config=config, logger=logger)
 
 
 def scenario(communication):
+    with open('./settings_info_device/device_info.json', 'r') as file: # only demo
+        settings_conf = json.load(file)
 
-    get_rec(communication, vad)
+    binary_audio = get_rec(communication, vad)
+    if binary_audio:
+        
+        server_url = "http://0.0.0.0:8000/process_audio/"
+        files = {'audio': ('audio.wav', binary_audio, 'audio/wav')}
+        headers = {'X-Device-Config': json.dumps(settings_conf)}
+        
+        try:
+            response = requests.post(server_url, files=files, headers=headers)
+            
+            if response.status_code == 200:
+                response_audio = response.content
+                updated_settings = json.loads(response.headers.get('X-Settings', '{}'))
+                print(f'Updated settings: {updated_settings}')
+                print(f'Response audio: {response_audio}')
+                
+            else:
+                print(f"ERROR: {response.status_code}, {response.text}")
+        
+        except Exception as e:
+            print(f"Request error: {e}")
+
     communication.audio_terminate()
 
 

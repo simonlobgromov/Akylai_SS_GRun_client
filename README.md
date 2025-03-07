@@ -1,3 +1,3 @@
 # AkylAI Smart Speaker
 
-Client Goggle Run
+Client Google Run
