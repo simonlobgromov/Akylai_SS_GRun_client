@@ -3,7 +3,8 @@ import subprocess
 import json
 
 class DeviceInfo:
-    self.info = None
+    def __init__(self):
+        self.info = None
 
     def get_info(self)->None:
         """
