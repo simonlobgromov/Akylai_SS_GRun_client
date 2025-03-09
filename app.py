@@ -8,11 +8,13 @@ from recorder.record import Recording
 from animation.gif import Animate
 import threading
 import subprocess
-from settings_info_device.about_me import get_json_info
+from settings_info_device.about_me import DeviceInfo
 from settings_info_device.make_settings import MakeSettings
 from config import Config
 from castom_logger import CustomLogger
-
+import tempfile
+import os
+import requests
 
 
 config = Config()
@@ -20,7 +22,7 @@ logger = CustomLogger()
 get_rec = Recording(config, logger)
 vad = SileroVAD(config=config, logger=logger)
 animate = Animate()
-
+device_info = DeviceInfo()
 
 def click()->None:
     command = ["aplay", './service_sounds/click.wav']
@@ -31,40 +33,49 @@ def click()->None:
         logger.error(f"Fucking ERROR: {str(e.stderr)}")
 
 
-def send_file()->tuple:
+def send_file(binary_audio:bytes, device_info:dict)->tuple:
 
-    # logger.info('Start send_file()')
-    # animate.set_task('sending')
-    # try:
-    #     result = client.predict(
-    #         audio_path=file(config.REC_PATH),
-    #         speaking_rate=0.8,
-    #         json_input=file('./settings_info_device/device_info.json'),
-    #         api_name="/process_audio"
-    #     )
-    # except Exception as e:
-    #     logger.error(f"gradio client ERROR: {str(e)}")
+    logger.info('Start send_file()')
+    animate.set_task('sending')
+             
+    files = {'audio': ('audio.wav', binary_audio, 'audio/wav')}
+    headers = {'X-Device-Config': json.dumps(device_info)}
+    
+    try:
+        response = requests.post(config.SERVER_URL, files=files, headers=headers)
+        
+        if response.status_code == 200:
+            response_audio = response.content
+            setting_config = json.loads(response.headers.get('X-Settings', '{}'))
 
-    # logger.info('End send_file(). File ressived')
-    # return result
-    pass
+            with tempfile.NamedTemporaryFile(suffix='.wav', delete=False) as temp_file:
+                temp_file.write(response_audio)
+                temp_file_path = temp_file.name
+            logger.info('End send_file(). File ressived')
+        else:
+            logger.error(f"ERROR: {response.status_code}, {response.text}")
+    
+    except Exception as e:
+        logger.error(f"Request error: {e}")
+
+    return temp_file_path, setting_config
 
 
 def scenario(communication):
 
     animate.set_task('recording')
     animation_thread = threading.Thread(target=animate.play_gif, args=(threading.current_thread(),))
-    device_info_thread = threading.Thread(target=get_json_info)
+    device_info_thread = threading.Thread(target=device_info.get_info)
     animation_thread.start()
     device_info_thread.start()
 
-    get_rec(communication, vad)
+    binary_audio = get_rec(communication, vad)
     communication.audio_terminate()
 
     device_info_thread.join()
 
-    if get_rec.file_created:
-        audio_path, setting_config = send_file()
+    if binary_audio:
+        audio_path, setting_config = send_file(binary_audio, device_info.info)
         make_settings = MakeSettings(setting_config)
         make_settings()
 
@@ -73,6 +84,7 @@ def scenario(communication):
             animate.set_task('play_answer')
             logger.info('Start PLAY')
             result = subprocess.run(command, check=True, text=True, capture_output=True)
+            os.unlink(audio_path)
         except subprocess.CalledProcessError as e:
             logger.error(f"PLAY ERROR: {str(e.stderr)}")
     

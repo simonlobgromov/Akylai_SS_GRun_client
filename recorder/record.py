@@ -1,5 +1,4 @@
 import torch
-# import scipy.io.wavfile as wavfile
 from collections import deque
 import io
 import wave
@@ -13,8 +12,6 @@ class Recording:
         self.NUM_EMPTY_END_CHUNKS = config.NUM_EMPTY_END_CHUNKS
         self.TOLERANCE = config.TOLERANCE
         self.THRESHOLD_VAD = config.THRESHOLD_VAD
-        # self.REC_PATH = config.REC_PATH
-
 
     def __call__(self, communication, vad)->bytes:
 
@@ -86,11 +83,6 @@ class Recording:
             self.logger.info('Audio prepared for sending')
             return wav_bytes
 
-            # path = self.REC_PATH
-            # waveform = torch.cat(audio)
-            # self.logger.info('Start saving file')
-            # wavfile.write(path, communication.RATE, waveform.numpy())
-            
         else:
             self.logger.info('File not created!!')
             return None

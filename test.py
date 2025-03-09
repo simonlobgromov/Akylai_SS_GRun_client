@@ -24,7 +24,7 @@ def scenario(communication):
     binary_audio = get_rec(communication, vad)
     if binary_audio:
         
-        server_url = "http://0.0.0.0:8000/process_audio/"
+        server_url = "http://50.217.254.161:40967/process_audio/"
         files = {'audio': ('audio.wav', binary_audio, 'audio/wav')}
         headers = {'X-Device-Config': json.dumps(settings_conf)}
         
@@ -34,9 +34,9 @@ def scenario(communication):
             if response.status_code == 200:
                 response_audio = response.content
                 updated_settings = json.loads(response.headers.get('X-Settings', '{}'))
-                print(f'Updated settings: {updated_settings}')
-                print(f'Response audio: {response_audio}')
-                
+                with open('response_audio.wav', 'wb') as f:
+                    f.write(response_audio)
+
             else:
                 print(f"ERROR: {response.status_code}, {response.text}")
         

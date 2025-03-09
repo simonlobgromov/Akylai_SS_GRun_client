@@ -7,3 +7,4 @@ scipy
 geocoder
 opencv-python
 requests
+tempfile
