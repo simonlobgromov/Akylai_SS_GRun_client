@@ -39,9 +39,8 @@ class Config:
     REC_BUFFER_SIZE: int = 5
     min_time: int = 6
     MIN_NUM_CHUNKS = int(min_time * RATE / CHUNK)
-    NUM_EMPTY_END_CHUNKS: int = 20
+    NUM_EMPTY_END_CHUNKS: int = 15
     TOLERANCE: int = 3
-    # REC_PATH: str = './recorder/recording.wav'
     VAD_model_path: str = './VAD_model/silero_vad_old_1280.jit'  # './VAD_model/silero_vad_16k_op15.onnx'
     SERVER_URL: str = "http://50.217.254.161:40967/process_audio/"
 
