@@ -53,13 +53,14 @@ def send_file(binary_audio:bytes, device_info:dict)->tuple:
                 temp_file.write(response_audio)
                 temp_file_path = temp_file.name
             logger.info('End send_file(). File ressived')
+            return temp_file_path, setting_config
         else:
             logger.error(f"ERROR: {response.status_code}, {response.text}")
+            raise Exception(f"Server error: {response.status_code}")
     
     except Exception as e:
         logger.error(f"Request error: {e}")
-
-    return temp_file_path, setting_config
+        raise
 
 
 def scenario(communication):
@@ -76,18 +77,21 @@ def scenario(communication):
     device_info_thread.join()
 
     if binary_audio:
-        audio_path, setting_config = send_file(binary_audio, device_info.info)
-        make_settings = MakeSettings(setting_config)
-        make_settings()
-
-        command = ["aplay", audio_path]
         try:
-            animate.set_task('play_answer')
-            logger.info('Start PLAY')
-            result = subprocess.run(command, check=True, text=True, capture_output=True)
-            os.unlink(audio_path)
-        except subprocess.CalledProcessError as e:
-            logger.error(f"PLAY ERROR: {str(e.stderr)}")
+            audio_path, setting_config = send_file(binary_audio, device_info.info)
+            make_settings = MakeSettings(setting_config)
+            make_settings()
+
+            command = ["aplay", audio_path]
+            try:
+                animate.set_task('play_answer')
+                logger.info('Start PLAY')
+                result = subprocess.run(command, check=True, text=True, capture_output=True)
+                os.unlink(audio_path)
+            except subprocess.CalledProcessError as e:
+                logger.error(f"PLAY ERROR: {str(e.stderr)}")
+        except Exception as e:
+            logger.error(f"Failed to process server response: {e}")
     
     animate.set_task('terminate_session')
 
