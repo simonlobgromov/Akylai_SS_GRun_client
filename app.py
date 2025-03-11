@@ -17,6 +17,9 @@ import tempfile
 import os
 import requests
 import json
+# WiFi
+from WiFi_connect_sound_config.check_wifi_script import check_wifi_connection
+from WiFi_connect_sound_config.config_listener import listen_WiFi
 
 
 config = Config()
@@ -176,7 +179,13 @@ def main()->None:
 
 
 if __name__ == "__main__":
-    system_sound.play_system_sound('click')
+    if check_wifi_connection():
+        system_sound.play_system_sound('click')
+        logger.info('WiFi is on point!')
+    else:
+        system_sound.play_system_sound('no_wifi')
+        logger.info('WiFi is not on point!')
+
     while True:
         try:
             main()

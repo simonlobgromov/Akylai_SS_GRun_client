@@ -45,29 +45,10 @@ class Config:
     SERVER_URL: str = "http://50.217.254.161:40967/process_audio/"
     # system sounds
     TASK_SOUNDS: dict = field(default_factory=lambda: {
-        'click': './service_sounds/wavs/click.wav',
-        'no_server_connect': './service_sounds/wavs/without_internet_server_sleep.wav'
+        'click' : './service_sounds/wavs/click.wav',
+        'no_server_connect' : './service_sounds/wavs/without_internet_server_sleep.wav',
+        'no_wifi' : './service_sounds/wavs/no_wifi_mes.wav',
+        'wifi_instruction' : './service_sounds/wavs/wifi_connect_instruction.wav',
+        'faild_decoding' : './service_sounds/wavs/faild_decoding.wav'
         })
-
-
-
-    # FORMAT = pyaudio.paFloat32
-    # CHANNELS: int = 1
-    # RATE: int = 16000
-    # CHUNK: int = 512 #1280
-    # WW_BUFFER_SIZE: int = 13 * 3
-    # THRESHOLD_WW: float = .95
-    # THRESHOLD_VAD: float = .7
-    # HOLD_COUNT: int = 13 * 3
-    # TIME_RESET_VAD: int = 10
-    # NUM_ITER_RESET_VAD: int = TIME_RESET_VAD * RATE // CHUNK
-    # # REC
-    # REC_BUFFER_SIZE: int = 5 * 3
-    # min_time: int = 6
-    # MIN_NUM_CHUNKS = int(min_time * RATE / CHUNK)
-    # NUM_EMPTY_END_CHUNKS: int = 20 * 2.5
-    # TOLERANCE: int = 3 * 3
-    # REC_PATH: str = './recorder/recording.wav'
-    # VAD_model_path: str = './VAD_model/silero_vad_new_512.jit'  # './VAD_model/silero_vad_16k_op15.onnx'
-
- 
+        
