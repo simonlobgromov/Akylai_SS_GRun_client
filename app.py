@@ -19,7 +19,7 @@ import requests
 import json
 # WiFi
 from WiFi_connect_sound_config.check_wifi_script import check_wifi_connection
-from WiFi_connect_sound_config.config_listener import listen_WiFi
+from WiFi_connect_sound_config.config_listener import WiFiListener
 
 
 config = Config()
@@ -29,6 +29,7 @@ vad = SileroVAD(config=config, logger=logger)
 animate = Animate()
 device_info = DeviceInfo()
 system_sound = SystemSound(config, logger)
+
 
 
 def send_file(binary_audio:bytes, device_info:dict)->tuple:
@@ -62,36 +63,42 @@ def send_file(binary_audio:bytes, device_info:dict)->tuple:
 
 def scenario(communication):
 
-    animate.set_task('recording')
-    animation_thread = threading.Thread(target=animate.play_gif, args=(threading.current_thread(),))
-    device_info_thread = threading.Thread(target=device_info.get_info)
-    animation_thread.start()
-    device_info_thread.start()
+    if check_wifi_connection():
+        animate.set_task('recording')
+        animation_thread = threading.Thread(target=animate.play_gif, args=(threading.current_thread(),))
+        device_info_thread = threading.Thread(target=device_info.get_info)
+        animation_thread.start()
+        device_info_thread.start()
 
-    binary_audio = get_rec(communication, vad)
-    communication.audio_terminate()
+        binary_audio = get_rec(communication, vad)
+        communication.audio_terminate()
 
-    device_info_thread.join()
+        device_info_thread.join()
 
-    if binary_audio:
-        try:
-            audio_path, setting_config = send_file(binary_audio, device_info.info)
-            make_settings = MakeSettings(setting_config)
-            make_settings()
-
-            command = ["aplay", audio_path]
+        if binary_audio:
             try:
-                animate.set_task('play_answer')
-                logger.info('Start PLAY')
-                result = subprocess.run(command, check=True, text=True, capture_output=True)
-                os.unlink(audio_path)
-            except subprocess.CalledProcessError as e:
-                logger.error(f"PLAY ERROR: {str(e.stderr)}")
-        except Exception as e:
-            system_sound.play_system_sound('no_server_connect')
-            logger.error(f"Failed to process server response: {e}")
-    
-    animate.set_task('terminate_session')
+                audio_path, setting_config = send_file(binary_audio, device_info.info)
+                make_settings = MakeSettings(setting_config)
+                make_settings()
+
+                command = ["aplay", audio_path]
+                try:
+                    animate.set_task('play_answer')
+                    logger.info('Start PLAY')
+                    result = subprocess.run(command, check=True, text=True, capture_output=True)
+                    os.unlink(audio_path)
+                except subprocess.CalledProcessError as e:
+                    logger.error(f"PLAY ERROR: {str(e.stderr)}")
+            except Exception as e:
+                system_sound.play_system_sound('no_server_connect')
+                logger.error(f"Failed to process server response: {e}")
+        
+        animate.set_task('terminate_session')
+
+    else:
+        communication.audio_terminate()
+        wifi_listener = WiFiListener(logger, system_sound)
+        wifi_listener()
 
 
 class Stream:

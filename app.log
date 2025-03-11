@@ -2882,3 +2882,48 @@ aplay: main:831: audio open error: No such device
 2025-03-11 08:51:14,195.195 - CustomLogger - INFO - Start stream
 2025-03-11 08:51:14,198.198 - CustomLogger - INFO - START LISTENING
 2025-03-11 08:51:17,500.500 - CustomLogger - INFO - Exiting program...
+1970-01-01 00:00:55,706.706 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
+1970-01-01 00:00:55,711.711 - CustomLogger - INFO - VAD reset state
+1970-01-01 00:00:55,762.762 - CustomLogger - INFO - Play no_wifi sound task!
+1970-01-01 00:01:01,961.961 - CustomLogger - INFO - WiFi is not on point!
+1970-01-01 00:01:02,026.026 - CustomLogger - INFO - Start stream
+1970-01-01 00:01:02,030.030 - CustomLogger - INFO - START LISTENING
+1970-01-01 00:01:11,802.802 - CustomLogger - INFO - __OY__! WW_prob: 0.9575851559638977, VAD_prob: 0.2614743411540985
+1970-01-01 00:01:11,806.806 - CustomLogger - INFO - Audio terminate
+1970-01-01 00:01:11,811.811 - CustomLogger - CRITICAL - An unexpected error occurred: name 'RATE' is not defined
+1970-01-01 00:01:25,207.207 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
+1970-01-01 00:01:25,208.208 - CustomLogger - INFO - VAD reset state
+1970-01-01 00:01:25,255.255 - CustomLogger - INFO - Play no_wifi sound task!
+1970-01-01 00:01:31,445.445 - CustomLogger - INFO - WiFi is not on point!
+1970-01-01 00:01:31,506.506 - CustomLogger - INFO - Start stream
+1970-01-01 00:01:31,509.509 - CustomLogger - INFO - START LISTENING
+1970-01-01 00:01:42,474.474 - CustomLogger - INFO - __OY__! WW_prob: 0.9500554800033569, VAD_prob: 0.33871349692344666
+1970-01-01 00:01:42,479.479 - CustomLogger - INFO - Audio terminate
+1970-01-01 00:01:42,484.484 - CustomLogger - CRITICAL - An unexpected error occurred: name 'RATE' is not defined
+1970-01-01 00:01:55,847.847 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
+1970-01-01 00:01:55,847.847 - CustomLogger - INFO - VAD reset state
+1970-01-01 00:01:55,894.894 - CustomLogger - INFO - Play no_wifi sound task!
+1970-01-01 00:02:02,085.085 - CustomLogger - INFO - WiFi is not on point!
+1970-01-01 00:02:02,147.147 - CustomLogger - INFO - Start stream
+1970-01-01 00:02:02,150.150 - CustomLogger - INFO - START LISTENING
+                                                           2025-03-11 11:34:55,918.918 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
+2025-03-11 11:34:55,918.918 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:34:55,974.974 - CustomLogger - INFO - Play click sound task!
+2025-03-11 11:34:57,178.178 - CustomLogger - INFO - WiFi is on point!
+2025-03-11 11:34:57,262.262 - CustomLogger - INFO - Start stream
+2025-03-11 11:34:57,267.267 - CustomLogger - INFO - START LISTENING
+2025-03-11 11:35:08,149.149 - CustomLogger - INFO - __OY__! WW_prob: 0.9626601338386536, VAD_prob: 0.2860682010650635
+2025-03-11 11:35:08,157.157 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:35:08,247.247 - CustomLogger - INFO - recorder is listening
+2025-03-11 11:35:09,234.234 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.8387284278869629 #
+2025-03-11 11:35:12,114.114 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.10790649801492691 #
+2025-03-11 11:35:12,115.115 - CustomLogger - INFO - File created
+2025-03-11 11:35:12,116.116 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 11:35:12,116.116 - CustomLogger - INFO - Audio terminate
+2025-03-11 11:35:12,120.120 - CustomLogger - INFO - Start send_file()
+2025-03-11 11:35:12,486.486 - CustomLogger - ERROR - Request error: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff5f0f1450>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 11:35:12,487.487 - CustomLogger - INFO - Play no_server_connect sound task!
+2025-03-11 11:35:20,458.458 - CustomLogger - ERROR - Failed to process server response: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff5f0f1450>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 11:35:20,549.549 - CustomLogger - INFO - Start stream
+2025-03-11 11:35:20,552.552 - CustomLogger - INFO - START LISTENING
+2025-03-11 11:35:31,687.687 - CustomLogger - INFO - VAD reset state
