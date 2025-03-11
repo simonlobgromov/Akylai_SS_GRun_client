@@ -1,7 +1,7 @@
-import dataclasses
+from dataclasses import dataclass, field
 import pyaudio
 
-@dataclasses.dataclass
+@dataclass
 class Config:
     """
     Configuration class for recording and speech detection parameters.
@@ -43,6 +43,11 @@ class Config:
     TOLERANCE: int = 3
     VAD_model_path: str = './VAD_model/silero_vad_old_1280.jit'  # './VAD_model/silero_vad_16k_op15.onnx'
     SERVER_URL: str = "http://50.217.254.161:40967/process_audio/"
+    # system sounds
+    TASK_SOUNDS: dict = field(default_factory=lambda: {
+        'click': './service_sounds/wavs/click.wav',
+        'no_server_connect': './service_sounds/wavs/without_internet_server_sleep.wav'
+        })
 
 
 

@@ -2249,4 +2249,636 @@ aplay: main:831: audio open error: No such device
 2025-03-10 10:32:13,127.127 - CustomLogger - ERROR - Failed to process server response: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff5b636a10>: Failed to establish a new connection: [Errno 113] No route to host'))
 2025-03-10 10:32:13,232.232 - CustomLogger - INFO - Start stream
 2025-03-10 10:32:13,235.235 - CustomLogger - INFO - START LISTENING
-2025-03-10 10:33:56,366.366 - CustomLogger - INFO - VAD reset state
+                                                                    2025-03-11 05:44:11,213.213 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
+2025-03-11 05:44:11,217.217 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:44:11,263.263 - CustomLogger - INFO - Play click()
+2025-03-11 05:44:12,545.545 - CustomLogger - INFO - Start stream
+2025-03-11 05:44:12,550.550 - CustomLogger - INFO - START LISTENING
+2025-03-11 05:44:20,146.146 - CustomLogger - INFO - __OY__! WW_prob: 0.9627751708030701, VAD_prob: 0.08511080592870712
+2025-03-11 05:44:20,149.149 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:44:20,224.224 - CustomLogger - INFO - recorder is listening
+2025-03-11 05:44:21,871.871 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.705980122089386 #
+2025-03-11 05:44:23,551.551 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.05106594040989876 #
+2025-03-11 05:44:23,551.551 - CustomLogger - INFO - File created
+2025-03-11 05:44:23,552.552 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 05:44:23,552.552 - CustomLogger - INFO - Audio terminate
+2025-03-11 05:44:23,556.556 - CustomLogger - INFO - Start send_file()
+2025-03-11 05:44:23,869.869 - CustomLogger - ERROR - Request error: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff7d427050>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 05:44:23,870.870 - CustomLogger - ERROR - Failed to process server response: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff7d427050>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 05:44:23,965.965 - CustomLogger - INFO - Start stream
+2025-03-11 05:44:23,968.968 - CustomLogger - INFO - START LISTENING
+2025-03-11 05:44:33,060.060 - CustomLogger - INFO - __OY__! WW_prob: 0.9734665155410767, VAD_prob: 0.5173627138137817
+2025-03-11 05:44:33,063.063 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:44:33,120.120 - CustomLogger - INFO - recorder is listening
+2025-03-11 05:44:34,305.305 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.9733996391296387 #
+2025-03-11 05:44:35,904.904 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.08169421553611755 #
+2025-03-11 05:44:35,905.905 - CustomLogger - INFO - File created
+2025-03-11 05:44:35,905.905 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 05:44:35,906.906 - CustomLogger - INFO - Audio terminate
+2025-03-11 05:44:35,910.910 - CustomLogger - INFO - Start send_file()
+2025-03-11 05:44:37,598.598 - CustomLogger - ERROR - Request error: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff84113990>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 05:44:37,609.609 - CustomLogger - ERROR - Failed to process server response: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff84113990>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 05:44:37,713.713 - CustomLogger - INFO - Start stream
+2025-03-11 05:44:37,716.716 - CustomLogger - INFO - START LISTENING
+                                                                                                                                                                                                                                                                                                                                                                                                                                                           1970-01-01 00:00:53,093.093 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
+1970-01-01 00:00:53,094.094 - CustomLogger - INFO - VAD reset state
+1970-01-01 00:00:53,144.144 - CustomLogger - INFO - Play click()
+2025-03-11 05:46:18,496.496 - CustomLogger - INFO - Start stream
+2025-03-11 05:46:18,500.500 - CustomLogger - INFO - START LISTENING
+2025-03-11 05:46:22,675.675 - CustomLogger - INFO - __OY__! WW_prob: 0.9775232672691345, VAD_prob: 0.02197098731994629
+2025-03-11 05:46:22,678.678 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:46:22,738.738 - CustomLogger - INFO - recorder is listening
+2025-03-11 05:46:24,162.162 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.8585456013679504 #
+2025-03-11 05:46:25,921.921 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.001433224999345839 #
+2025-03-11 05:46:25,921.921 - CustomLogger - INFO - File created
+2025-03-11 05:46:25,922.922 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 05:46:25,923.923 - CustomLogger - INFO - Audio terminate
+2025-03-11 05:46:28,827.827 - CustomLogger - INFO - Start send_file()
+2025-03-11 05:46:50,361.361 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 05:46:50,372.372 - CustomLogger - INFO - Start PLAY
+2025-03-11 05:46:55,249.249 - CustomLogger - INFO - Start stream
+2025-03-11 05:46:55,252.252 - CustomLogger - INFO - START LISTENING
+2025-03-11 05:47:02,103.103 - CustomLogger - INFO - __OY__! WW_prob: 0.9774532318115234, VAD_prob: 0.010822239331901073
+2025-03-11 05:47:02,109.109 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:47:02,150.150 - CustomLogger - INFO - recorder is listening
+2025-03-11 05:47:03,109.109 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.8115314841270447 #
+2025-03-11 05:47:05,510.510 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.09489341825246811 #
+2025-03-11 05:47:05,510.510 - CustomLogger - INFO - File created
+2025-03-11 05:47:05,511.511 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 05:47:05,511.511 - CustomLogger - INFO - Audio terminate
+2025-03-11 05:47:05,516.516 - CustomLogger - INFO - Start send_file()
+2025-03-11 05:47:18,798.798 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 05:47:18,809.809 - CustomLogger - INFO - Start PLAY
+2025-03-11 05:47:35,688.688 - CustomLogger - INFO - Start stream
+2025-03-11 05:47:35,691.691 - CustomLogger - INFO - START LISTENING
+2025-03-11 05:47:38,062.062 - CustomLogger - INFO - __OY__! WW_prob: 0.9554113149642944, VAD_prob: 0.03752477839589119
+2025-03-11 05:47:38,064.064 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:47:38,090.090 - CustomLogger - INFO - recorder is listening
+2025-03-11 05:47:39,148.148 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.7198682427406311 #
+2025-03-11 05:47:41,393.393 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.004901778884232044 #
+2025-03-11 05:47:41,393.393 - CustomLogger - INFO - File created
+2025-03-11 05:47:41,394.394 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 05:47:41,394.394 - CustomLogger - INFO - Audio terminate
+2025-03-11 05:47:41,399.399 - CustomLogger - INFO - Start send_file()
+2025-03-11 05:47:51,622.622 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 05:47:51,633.633 - CustomLogger - INFO - Start PLAY
+2025-03-11 05:48:19,640.640 - CustomLogger - INFO - Start stream
+2025-03-11 05:48:19,643.643 - CustomLogger - INFO - START LISTENING
+2025-03-11 05:48:22,491.491 - CustomLogger - INFO - __OY__! WW_prob: 0.9738120436668396, VAD_prob: 0.005458673927932978
+2025-03-11 05:48:22,494.494 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:48:22,522.522 - CustomLogger - INFO - recorder is listening
+2025-03-11 05:48:23,903.903 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.873858630657196 #
+2025-03-11 05:48:27,020.020 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.09943459182977676 #
+2025-03-11 05:48:27,020.020 - CustomLogger - INFO - File created
+2025-03-11 05:48:27,021.021 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 05:48:27,021.021 - CustomLogger - INFO - Audio terminate
+2025-03-11 05:48:27,025.025 - CustomLogger - INFO - Start send_file()
+2025-03-11 05:48:33,753.753 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 05:48:33,764.764 - CustomLogger - INFO - Start PLAY
+2025-03-11 05:48:42,014.014 - CustomLogger - INFO - Start stream
+2025-03-11 05:48:42,017.017 - CustomLogger - INFO - START LISTENING
+2025-03-11 05:48:46,466.466 - CustomLogger - INFO - __OY__! WW_prob: 0.9774065017700195, VAD_prob: 0.12458300590515137
+2025-03-11 05:48:46,468.468 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:48:46,509.509 - CustomLogger - INFO - recorder is listening
+2025-03-11 05:48:47,795.795 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.94390869140625 #
+2025-03-11 05:48:49,475.475 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.08655977249145508 #
+2025-03-11 05:48:49,475.475 - CustomLogger - INFO - File created
+2025-03-11 05:48:49,476.476 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 05:48:49,476.476 - CustomLogger - INFO - Audio terminate
+2025-03-11 05:48:52,216.216 - CustomLogger - INFO - Start send_file()
+2025-03-11 05:49:00,210.210 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 05:49:00,220.220 - CustomLogger - INFO - Start PLAY
+2025-03-11 05:49:11,226.226 - CustomLogger - INFO - Start stream
+2025-03-11 05:49:11,229.229 - CustomLogger - INFO - START LISTENING
+2025-03-11 05:49:15,039.039 - CustomLogger - INFO - __OY__! WW_prob: 0.9697180390357971, VAD_prob: 0.338529497385025
+2025-03-11 05:49:15,042.042 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:49:15,073.073 - CustomLogger - INFO - recorder is listening
+2025-03-11 05:49:16,213.213 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.9363651871681213 #
+2025-03-11 05:49:19,646.646 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.08925887197256088 #
+2025-03-11 05:49:19,647.647 - CustomLogger - INFO - File created
+2025-03-11 05:49:19,647.647 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 05:49:19,648.648 - CustomLogger - INFO - Audio terminate
+2025-03-11 05:49:19,653.653 - CustomLogger - INFO - Start send_file()
+2025-03-11 05:49:34,519.519 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 05:49:34,530.530 - CustomLogger - INFO - Start PLAY
+2025-03-11 05:49:49,409.409 - CustomLogger - INFO - Start stream
+2025-03-11 05:49:49,412.412 - CustomLogger - INFO - START LISTENING
+2025-03-11 05:50:03,783.783 - CustomLogger - INFO - __OY__! WW_prob: 0.9511956572532654, VAD_prob: 0.34223413467407227
+2025-03-11 05:50:03,785.785 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:50:03,876.876 - CustomLogger - INFO - recorder is listening
+2025-03-11 05:50:05,270.270 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.9863850474357605 #
+2025-03-11 05:50:06,950.950 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.3012804687023163 #
+2025-03-11 05:50:06,950.950 - CustomLogger - INFO - File created
+2025-03-11 05:50:06,951.951 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 05:50:06,951.951 - CustomLogger - INFO - Audio terminate
+2025-03-11 05:50:06,956.956 - CustomLogger - INFO - Start send_file()
+2025-03-11 05:50:19,848.848 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 05:50:19,859.859 - CustomLogger - INFO - Start PLAY
+2025-03-11 05:50:29,861.861 - CustomLogger - INFO - Start stream
+2025-03-11 05:50:29,864.864 - CustomLogger - INFO - START LISTENING
+2025-03-11 05:50:36,235.235 - CustomLogger - INFO - __OY__! WW_prob: 0.9594538807868958, VAD_prob: 0.04110812768340111
+2025-03-11 05:50:36,237.237 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:50:36,281.281 - CustomLogger - INFO - recorder is listening
+2025-03-11 05:50:37,004.004 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.7988498210906982 #
+2025-03-11 05:50:41,322.322 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.10217169672250748 #
+2025-03-11 05:50:41,322.322 - CustomLogger - INFO - File created
+2025-03-11 05:50:41,323.323 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 05:50:41,323.323 - CustomLogger - INFO - Audio terminate
+2025-03-11 05:50:41,328.328 - CustomLogger - INFO - Start send_file()
+2025-03-11 05:50:50,763.763 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 05:50:50,773.773 - CustomLogger - INFO - Start PLAY
+2025-03-11 05:51:10,029.029 - CustomLogger - INFO - Start stream
+2025-03-11 05:51:10,032.032 - CustomLogger - INFO - START LISTENING
+2025-03-11 05:51:21,167.167 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:52:04,081.081 - CustomLogger - INFO - __OY__! WW_prob: 0.9646885991096497, VAD_prob: 0.7354864478111267
+2025-03-11 05:52:04,083.083 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:52:04,287.287 - CustomLogger - INFO - recorder is listening
+2025-03-11 05:52:06,544.544 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.7954445481300354 #
+2025-03-11 05:52:08,384.384 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.0027945861220359802 #
+2025-03-11 05:52:08,384.384 - CustomLogger - INFO - File created
+2025-03-11 05:52:08,385.385 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 05:52:08,385.385 - CustomLogger - INFO - Audio terminate
+2025-03-11 05:52:10,005.005 - CustomLogger - INFO - Start send_file()
+2025-03-11 05:52:16,779.779 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 05:52:16,789.789 - CustomLogger - INFO - Start PLAY
+2025-03-11 05:52:26,669.669 - CustomLogger - INFO - Start stream
+2025-03-11 05:52:26,672.672 - CustomLogger - INFO - START LISTENING
+2025-03-11 05:52:35,124.124 - CustomLogger - INFO - __OY__! WW_prob: 0.9749411344528198, VAD_prob: 0.009757261723279953
+2025-03-11 05:52:35,126.126 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:52:35,185.185 - CustomLogger - INFO - recorder is listening
+2025-03-11 05:52:36,451.451 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.883128821849823 #
+2025-03-11 05:52:38,611.611 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.11410003155469894 #
+2025-03-11 05:52:38,612.612 - CustomLogger - INFO - File created
+2025-03-11 05:52:38,612.612 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 05:52:38,613.613 - CustomLogger - INFO - Audio terminate
+2025-03-11 05:52:41,344.344 - CustomLogger - INFO - Start send_file()
+2025-03-11 05:52:49,674.674 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 05:52:49,685.685 - CustomLogger - INFO - Start PLAY
+2025-03-11 05:53:03,562.562 - CustomLogger - INFO - Start stream
+2025-03-11 05:53:03,565.565 - CustomLogger - INFO - START LISTENING
+2025-03-11 05:53:59,401.401 - CustomLogger - INFO - __OY__! WW_prob: 0.9502487778663635, VAD_prob: 0.40533676743507385
+2025-03-11 05:53:59,404.404 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:53:59,657.657 - CustomLogger - INFO - recorder is listening
+2025-03-11 05:54:00,716.716 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.7650194764137268 #
+2025-03-11 05:54:04,076.076 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.0025288581382483244 #
+2025-03-11 05:54:04,076.076 - CustomLogger - INFO - File created
+2025-03-11 05:54:04,077.077 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 05:54:04,077.077 - CustomLogger - INFO - Audio terminate
+2025-03-11 05:54:05,339.339 - CustomLogger - INFO - Start send_file()
+2025-03-11 05:54:12,009.009 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 05:54:12,020.020 - CustomLogger - INFO - Start PLAY
+2025-03-11 05:54:25,150.150 - CustomLogger - INFO - Start stream
+2025-03-11 05:54:25,153.153 - CustomLogger - INFO - START LISTENING
+2025-03-11 05:54:51,815.815 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:55:01,975.975 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:55:18,089.089 - CustomLogger - INFO - __OY__! WW_prob: 0.9515920877456665, VAD_prob: 0.15547215938568115
+2025-03-11 05:55:18,091.091 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:55:18,173.173 - CustomLogger - INFO - recorder is listening
+2025-03-11 05:55:19,016.016 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.9392485618591309 #
+2025-03-11 05:55:20,776.776 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.12233927100896835 #
+2025-03-11 05:55:20,776.776 - CustomLogger - INFO - File created
+2025-03-11 05:55:20,777.777 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 05:55:20,777.777 - CustomLogger - INFO - Audio terminate
+2025-03-11 05:55:20,782.782 - CustomLogger - INFO - Start send_file()
+2025-03-11 05:55:28,100.100 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 05:55:28,110.110 - CustomLogger - INFO - Start PLAY
+2025-03-11 05:55:32,864.864 - CustomLogger - INFO - Start stream
+2025-03-11 05:55:32,867.867 - CustomLogger - INFO - START LISTENING
+2025-03-11 05:55:53,568.568 - CustomLogger - INFO - __OY__! WW_prob: 0.9802401661872864, VAD_prob: 0.1383334994316101
+2025-03-11 05:55:53,570.570 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:55:53,675.675 - CustomLogger - INFO - recorder is listening
+2025-03-11 05:55:55,054.054 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.7190133929252625 #
+2025-03-11 05:55:57,698.698 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.09956398606300354 #
+2025-03-11 05:55:57,698.698 - CustomLogger - INFO - File created
+2025-03-11 05:55:57,699.699 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 05:55:57,699.699 - CustomLogger - INFO - Audio terminate
+2025-03-11 05:55:57,704.704 - CustomLogger - INFO - Start send_file()
+2025-03-11 05:56:07,937.937 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 05:56:07,948.948 - CustomLogger - INFO - Start PLAY
+2025-03-11 05:56:15,702.702 - CustomLogger - INFO - Start stream
+2025-03-11 05:56:15,705.705 - CustomLogger - INFO - START LISTENING
+2025-03-11 05:56:26,846.846 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:56:29,997.997 - CustomLogger - INFO - __OY__! WW_prob: 0.970122218132019, VAD_prob: 0.2841339409351349
+2025-03-11 05:56:30,000.000 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:56:30,018.018 - CustomLogger - INFO - recorder is listening
+2025-03-11 05:56:30,925.925 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.7539501786231995 #
+2025-03-11 05:56:33,403.403 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.09993592649698257 #
+2025-03-11 05:56:33,403.403 - CustomLogger - INFO - File created
+2025-03-11 05:56:33,404.404 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 05:56:33,404.404 - CustomLogger - INFO - Audio terminate
+2025-03-11 05:56:33,409.409 - CustomLogger - INFO - Start send_file()
+2025-03-11 05:56:43,092.092 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 05:56:43,103.103 - CustomLogger - INFO - Start PLAY
+2025-03-11 05:56:54,849.849 - CustomLogger - INFO - Start stream
+2025-03-11 05:56:54,852.852 - CustomLogger - INFO - START LISTENING
+2025-03-11 05:57:05,987.987 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:57:13,705.705 - CustomLogger - INFO - __OY__! WW_prob: 0.967577338218689, VAD_prob: 0.1611962765455246
+2025-03-11 05:57:13,707.707 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:57:13,745.745 - CustomLogger - INFO - recorder is listening
+2025-03-11 05:57:15,026.026 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.884871244430542 #
+2025-03-11 05:57:17,586.586 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.10117397457361221 #
+2025-03-11 05:57:17,587.587 - CustomLogger - INFO - File created
+2025-03-11 05:57:17,587.587 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 05:57:17,588.588 - CustomLogger - INFO - Audio terminate
+2025-03-11 05:57:17,592.592 - CustomLogger - INFO - Start send_file()
+2025-03-11 05:57:24,265.265 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 05:57:24,276.276 - CustomLogger - INFO - Start PLAY
+2025-03-11 05:57:30,026.026 - CustomLogger - INFO - Start stream
+2025-03-11 05:57:30,030.030 - CustomLogger - INFO - START LISTENING
+2025-03-11 05:58:01,604.604 - CustomLogger - INFO - __OY__! WW_prob: 0.9734150767326355, VAD_prob: 0.8124513626098633
+2025-03-11 05:58:01,606.606 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:58:01,765.765 - CustomLogger - INFO - recorder is listening
+2025-03-11 05:58:02,744.744 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.8399222493171692 #
+2025-03-11 05:58:06,346.346 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.05140504613518715 #
+2025-03-11 05:58:06,347.347 - CustomLogger - INFO - File created
+2025-03-11 05:58:06,347.347 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 05:58:06,348.348 - CustomLogger - INFO - Audio terminate
+2025-03-11 05:58:06,352.352 - CustomLogger - INFO - Start send_file()
+2025-03-11 05:58:27,096.096 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 05:58:27,107.107 - CustomLogger - INFO - Start PLAY
+2025-03-11 05:58:44,362.362 - CustomLogger - INFO - Start stream
+2025-03-11 05:58:44,364.364 - CustomLogger - INFO - START LISTENING
+2025-03-11 05:58:55,503.503 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:59:08,703.703 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:59:29,103.103 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:59:39,266.266 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:59:49,426.426 - CustomLogger - INFO - VAD reset state
+2025-03-11 05:59:59,587.587 - CustomLogger - INFO - VAD reset state
+2025-03-11 06:00:13,267.267 - CustomLogger - INFO - VAD reset state
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     2025-03-11 06:02:16,602.602 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
+2025-03-11 06:02:16,607.607 - CustomLogger - INFO - VAD reset state
+2025-03-11 06:02:16,653.653 - CustomLogger - INFO - Play click()
+2025-03-11 06:02:17,937.937 - CustomLogger - INFO - Start stream
+2025-03-11 06:02:17,942.942 - CustomLogger - INFO - START LISTENING
+2025-03-11 06:02:22,664.664 - CustomLogger - INFO - __OY__! WW_prob: 0.9585580825805664, VAD_prob: 0.00649481825530529
+2025-03-11 06:02:22,667.667 - CustomLogger - INFO - VAD reset state
+2025-03-11 06:02:22,728.728 - CustomLogger - INFO - recorder is listening
+2025-03-11 06:02:23,996.996 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.8312344551086426 #
+2025-03-11 06:02:26,150.150 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.07070548832416534 #
+2025-03-11 06:02:26,151.151 - CustomLogger - INFO - File created
+2025-03-11 06:02:26,152.152 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 06:02:26,152.152 - CustomLogger - INFO - Audio terminate
+2025-03-11 06:02:26,156.156 - CustomLogger - INFO - Start send_file()
+2025-03-11 06:02:32,763.763 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 06:02:32,773.773 - CustomLogger - INFO - Start PLAY
+2025-03-11 06:02:45,170.170 - CustomLogger - INFO - Start stream
+2025-03-11 06:02:45,173.173 - CustomLogger - INFO - START LISTENING
+2025-03-11 06:02:48,186.186 - CustomLogger - INFO - __OY__! WW_prob: 0.9576252698898315, VAD_prob: 0.2586376368999481
+2025-03-11 06:02:48,192.192 - CustomLogger - INFO - VAD reset state
+2025-03-11 06:02:48,220.220 - CustomLogger - INFO - recorder is listening
+2025-03-11 06:02:48,956.956 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.928426206111908 #
+2025-03-11 06:02:51,271.271 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.07125037908554077 #
+2025-03-11 06:02:51,272.272 - CustomLogger - INFO - File created
+2025-03-11 06:02:51,272.272 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 06:02:51,273.273 - CustomLogger - INFO - Audio terminate
+2025-03-11 06:02:51,277.277 - CustomLogger - INFO - Start send_file()
+2025-03-11 06:03:01,950.950 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 06:03:01,961.961 - CustomLogger - INFO - Start PLAY
+2025-03-11 06:03:30,361.361 - CustomLogger - INFO - Start stream
+2025-03-11 06:03:30,364.364 - CustomLogger - INFO - START LISTENING
+2025-03-11 06:03:32,415.415 - CustomLogger - INFO - __OY__! WW_prob: 0.9734992384910583, VAD_prob: 0.16619683802127838
+2025-03-11 06:03:32,417.417 - CustomLogger - INFO - VAD reset state
+2025-03-11 06:03:32,439.439 - CustomLogger - INFO - recorder is listening
+2025-03-11 06:03:32,701.701 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.8094028830528259 #
+2025-03-11 06:03:35,741.741 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.10566159337759018 #
+2025-03-11 06:03:35,742.742 - CustomLogger - INFO - File created
+2025-03-11 06:03:35,742.742 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 06:03:35,743.743 - CustomLogger - INFO - Audio terminate
+2025-03-11 06:03:35,747.747 - CustomLogger - INFO - Start send_file()
+2025-03-11 06:03:41,811.811 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 06:03:41,822.822 - CustomLogger - INFO - Start PLAY
+2025-03-11 06:03:52,847.847 - CustomLogger - INFO - Start stream
+2025-03-11 06:03:52,850.850 - CustomLogger - INFO - START LISTENING
+2025-03-11 06:04:19,222.222 - CustomLogger - INFO - __OY__! WW_prob: 0.9833263754844666, VAD_prob: 0.762988269329071
+2025-03-11 06:04:19,225.225 - CustomLogger - INFO - VAD reset state
+2025-03-11 06:04:19,369.369 - CustomLogger - INFO - recorder is listening
+2025-03-11 06:04:20,829.829 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.7376811504364014 #
+2025-03-11 06:04:22,268.268 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.18017037212848663 #
+2025-03-11 06:04:22,269.269 - CustomLogger - INFO - File created
+2025-03-11 06:04:22,269.269 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 06:04:22,269.269 - CustomLogger - INFO - Audio terminate
+2025-03-11 06:04:22,274.274 - CustomLogger - INFO - Start send_file()
+2025-03-11 06:04:28,048.048 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 06:04:28,059.059 - CustomLogger - INFO - Start PLAY
+2025-03-11 06:04:41,583.583 - CustomLogger - INFO - Start stream
+2025-03-11 06:04:41,586.586 - CustomLogger - INFO - START LISTENING
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            2025-03-11 06:07:54,790.790 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
+2025-03-11 06:07:54,794.794 - CustomLogger - INFO - VAD reset state
+2025-03-11 06:07:54,841.841 - CustomLogger - INFO - Play click()
+2025-03-11 06:07:56,124.124 - CustomLogger - INFO - Start stream
+2025-03-11 06:07:56,128.128 - CustomLogger - INFO - START LISTENING
+2025-03-11 06:11:57,155.155 - CustomLogger - INFO - VAD reset state
+2025-03-11 06:16:11,530.530 - CustomLogger - INFO - VAD reset state
+2025-03-11 06:16:42,002.002 - CustomLogger - INFO - VAD reset state
+2025-03-11 06:16:49,957.957 - CustomLogger - INFO - __OY__! WW_prob: 0.9785025119781494, VAD_prob: 0.7148406505584717
+2025-03-11 06:16:49,960.960 - CustomLogger - INFO - VAD reset state
+2025-03-11 06:16:49,995.995 - CustomLogger - INFO - recorder is listening
+2025-03-11 06:16:51,206.206 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.8750352263450623 #
+2025-03-11 06:16:52,805.805 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.12255585193634033 #
+2025-03-11 06:16:52,805.805 - CustomLogger - INFO - File created
+2025-03-11 06:16:52,806.806 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 06:16:52,806.806 - CustomLogger - INFO - Audio terminate
+2025-03-11 06:16:52,810.810 - CustomLogger - INFO - Start send_file()
+2025-03-11 06:16:58,283.283 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 06:16:58,294.294 - CustomLogger - INFO - Start PLAY
+2025-03-11 06:17:03,944.944 - CustomLogger - INFO - Start stream
+2025-03-11 06:17:03,947.947 - CustomLogger - INFO - START LISTENING
+2025-03-11 06:17:15,087.087 - CustomLogger - INFO - VAD reset state
+2025-03-11 06:17:27,924.924 - CustomLogger - INFO - __OY__! WW_prob: 0.9530773758888245, VAD_prob: 0.6324777007102966
+2025-03-11 06:17:27,927.927 - CustomLogger - INFO - VAD reset state
+2025-03-11 06:17:27,991.991 - CustomLogger - INFO - recorder is listening
+2025-03-11 06:17:28,851.851 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.9394944310188293 #
+2025-03-11 06:17:33,172.172 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.4841649532318115 #
+2025-03-11 06:17:33,172.172 - CustomLogger - INFO - File created
+2025-03-11 06:17:33,177.177 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 06:17:33,177.177 - CustomLogger - INFO - Audio terminate
+2025-03-11 06:17:33,182.182 - CustomLogger - INFO - Start send_file()
+2025-03-11 06:17:42,970.970 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 06:17:42,980.980 - CustomLogger - INFO - Start PLAY
+2025-03-11 06:17:55,636.636 - CustomLogger - INFO - Start stream
+2025-03-11 06:17:55,639.639 - CustomLogger - INFO - START LISTENING
+2025-03-11 06:18:01,212.212 - CustomLogger - INFO - __OY__! WW_prob: 0.9802180528640747, VAD_prob: 0.37594330310821533
+2025-03-11 06:18:01,215.215 - CustomLogger - INFO - VAD reset state
+2025-03-11 06:18:01,264.264 - CustomLogger - INFO - recorder is listening
+2025-03-11 06:18:04,221.221 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.8259735107421875 #
+2025-03-11 06:18:07,900.900 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.0841551348567009 #
+2025-03-11 06:18:07,900.900 - CustomLogger - INFO - File created
+2025-03-11 06:18:07,901.901 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 06:18:07,901.901 - CustomLogger - INFO - Audio terminate
+2025-03-11 06:18:07,906.906 - CustomLogger - INFO - Start send_file()
+2025-03-11 06:18:14,145.145 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 06:18:14,155.155 - CustomLogger - INFO - Start PLAY
+2025-03-11 06:18:23,301.301 - CustomLogger - INFO - Start stream
+2025-03-11 06:18:23,304.304 - CustomLogger - INFO - START LISTENING
+2025-03-11 06:18:30,635.635 - CustomLogger - INFO - __OY__! WW_prob: 0.9594231843948364, VAD_prob: 0.5162808299064636
+2025-03-11 06:18:30,637.637 - CustomLogger - INFO - VAD reset state
+2025-03-11 06:18:30,705.705 - CustomLogger - INFO - recorder is listening
+2025-03-11 06:18:30,928.928 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.768101692199707 #
+2025-03-11 06:18:36,202.202 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.5726083517074585 #
+2025-03-11 06:18:36,202.202 - CustomLogger - INFO - File created
+2025-03-11 06:18:36,203.203 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 06:18:36,204.204 - CustomLogger - INFO - Audio terminate
+2025-03-11 06:18:36,209.209 - CustomLogger - INFO - Start send_file()
+2025-03-11 06:18:51,488.488 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 06:18:51,499.499 - CustomLogger - INFO - Start PLAY
+2025-03-11 06:19:11,647.647 - CustomLogger - INFO - Start stream
+2025-03-11 06:19:11,650.650 - CustomLogger - INFO - START LISTENING
+2025-03-11 06:19:21,062.062 - CustomLogger - INFO - __OY__! WW_prob: 0.9801334142684937, VAD_prob: 0.5111109614372253
+2025-03-11 06:19:21,064.064 - CustomLogger - INFO - VAD reset state
+2025-03-11 06:19:21,133.133 - CustomLogger - INFO - recorder is listening
+2025-03-11 06:19:23,353.353 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.9942552447319031 #
+2025-03-11 06:19:26,868.868 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.08599569648504257 #
+2025-03-11 06:19:26,868.868 - CustomLogger - INFO - File created
+2025-03-11 06:19:26,869.869 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 06:19:26,869.869 - CustomLogger - INFO - Audio terminate
+2025-03-11 06:19:26,874.874 - CustomLogger - INFO - Start send_file()
+2025-03-11 06:19:35,468.468 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 06:19:35,479.479 - CustomLogger - INFO - Start PLAY
+2025-03-11 06:20:03,503.503 - CustomLogger - INFO - Start stream
+2025-03-11 06:20:03,506.506 - CustomLogger - INFO - START LISTENING
+2025-03-11 06:20:32,841.841 - CustomLogger - INFO - __OY__! WW_prob: 0.9517512321472168, VAD_prob: 0.3218713104724884
+2025-03-11 06:20:32,843.843 - CustomLogger - INFO - VAD reset state
+2025-03-11 06:20:33,007.007 - CustomLogger - INFO - recorder is listening
+2025-03-11 06:20:35,350.350 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.8962914943695068 #
+2025-03-11 06:20:38,311.311 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.0005807540146633983 #
+2025-03-11 06:20:38,312.312 - CustomLogger - INFO - File created
+2025-03-11 06:20:38,313.313 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 06:20:38,313.313 - CustomLogger - INFO - Audio terminate
+2025-03-11 06:20:38,317.317 - CustomLogger - INFO - Start send_file()
+2025-03-11 06:20:46,621.621 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 06:20:46,632.632 - CustomLogger - INFO - Start PLAY
+2025-03-11 06:21:09,156.156 - CustomLogger - INFO - Start stream
+2025-03-11 06:21:09,159.159 - CustomLogger - INFO - START LISTENING
+2025-03-11 06:21:12,490.490 - CustomLogger - INFO - __OY__! WW_prob: 0.9647976756095886, VAD_prob: 0.020191969349980354
+2025-03-11 06:21:12,496.496 - CustomLogger - INFO - VAD reset state
+2025-03-11 06:21:12,531.531 - CustomLogger - INFO - recorder is listening
+2025-03-11 06:21:14,538.538 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.9900493621826172 #
+2025-03-11 06:21:17,898.898 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.06820841878652573 #
+2025-03-11 06:21:17,898.898 - CustomLogger - INFO - File created
+2025-03-11 06:21:17,899.899 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 06:21:17,899.899 - CustomLogger - INFO - Audio terminate
+2025-03-11 06:21:17,905.905 - CustomLogger - INFO - Start send_file()
+2025-03-11 06:21:34,456.456 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 06:21:34,467.467 - CustomLogger - INFO - Start PLAY
+2025-03-11 06:21:57,493.493 - CustomLogger - INFO - Start stream
+2025-03-11 06:21:57,495.495 - CustomLogger - INFO - START LISTENING
+2025-03-11 06:22:16,506.506 - CustomLogger - INFO - __OY__! WW_prob: 0.9801334142684937, VAD_prob: 0.41726016998291016
+2025-03-11 06:22:16,508.508 - CustomLogger - INFO - VAD reset state
+2025-03-11 06:22:16,625.625 - CustomLogger - INFO - recorder is listening
+2025-03-11 06:22:18,324.324 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.9742684960365295 #
+2025-03-11 06:22:22,005.005 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.0013212324120104313 #
+2025-03-11 06:22:22,005.005 - CustomLogger - INFO - File created
+2025-03-11 06:22:22,006.006 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 06:22:22,006.006 - CustomLogger - INFO - Audio terminate
+2025-03-11 06:22:22,010.010 - CustomLogger - INFO - Start send_file()
+2025-03-11 06:22:30,321.321 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 06:22:30,332.332 - CustomLogger - INFO - Start PLAY
+2025-03-11 06:22:41,982.982 - CustomLogger - INFO - Start stream
+2025-03-11 06:22:41,985.985 - CustomLogger - INFO - START LISTENING
+2025-03-11 06:23:05,558.558 - CustomLogger - INFO - __OY__! WW_prob: 0.9550928473472595, VAD_prob: 0.47642073035240173
+2025-03-11 06:23:05,560.560 - CustomLogger - INFO - VAD reset state
+2025-03-11 06:23:05,694.694 - CustomLogger - INFO - recorder is listening
+2025-03-11 06:23:08,514.514 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.738056480884552 #
+2025-03-11 06:23:11,954.954 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.004896365571767092 #
+2025-03-11 06:23:11,955.955 - CustomLogger - INFO - File created
+2025-03-11 06:23:11,956.956 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 06:23:11,956.956 - CustomLogger - INFO - Audio terminate
+2025-03-11 06:23:11,960.960 - CustomLogger - INFO - Start send_file()
+2025-03-11 06:23:48,398.398 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 06:23:48,409.409 - CustomLogger - INFO - Start PLAY
+2025-03-11 06:24:13,934.934 - CustomLogger - INFO - Start stream
+2025-03-11 06:24:13,937.937 - CustomLogger - INFO - START LISTENING
+2025-03-11 06:25:31,112.112 - CustomLogger - INFO - __OY__! WW_prob: 0.976243793964386, VAD_prob: 0.5422998070716858
+2025-03-11 06:25:31,114.114 - CustomLogger - INFO - VAD reset state
+2025-03-11 06:25:31,464.464 - CustomLogger - INFO - recorder is listening
+2025-03-11 06:25:32,843.843 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.7535409927368164 #
+2025-03-11 06:25:37,563.563 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.1742401272058487 #
+2025-03-11 06:25:37,564.564 - CustomLogger - INFO - File created
+2025-03-11 06:25:37,564.564 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 06:25:37,565.565 - CustomLogger - INFO - Audio terminate
+2025-03-11 06:25:37,569.569 - CustomLogger - INFO - Start send_file()
+2025-03-11 06:26:05,066.066 - CustomLogger - INFO - End send_file(). File ressived
+2025-03-11 06:26:05,077.077 - CustomLogger - INFO - Start PLAY
+2025-03-11 06:26:24,978.978 - CustomLogger - INFO - Start stream
+2025-03-11 06:26:24,981.981 - CustomLogger - INFO - START LISTENING
+2025-03-11 06:27:04,438.438 - CustomLogger - INFO - VAD reset state
+2025-03-11 06:27:23,464.464 - CustomLogger - INFO - __OY__! WW_prob: 0.9512682557106018, VAD_prob: 0.38774093985557556
+2025-03-11 06:27:23,466.466 - CustomLogger - INFO - VAD reset state
+2025-03-11 06:27:23,556.556 - CustomLogger - INFO - recorder is listening
+2025-03-11 06:27:24,153.153 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.827472984790802 #
+2025-03-11 06:27:27,431.431 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.24311132729053497 #
+2025-03-11 06:27:27,432.432 - CustomLogger - INFO - File created
+2025-03-11 06:27:27,433.433 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 06:27:27,433.433 - CustomLogger - INFO - Audio terminate
+2025-03-11 06:27:27,437.437 - CustomLogger - INFO - Start send_file()
+2025-03-11 06:27:27,786.786 - CustomLogger - ERROR - Request error: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff7c9297d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 06:27:27,796.796 - CustomLogger - ERROR - Failed to process server response: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff7c9297d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 06:27:27,898.898 - CustomLogger - INFO - Start stream
+2025-03-11 06:27:27,901.901 - CustomLogger - INFO - START LISTENING
+2025-03-11 06:52:46,395.395 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
+2025-03-11 06:52:46,399.399 - CustomLogger - INFO - VAD reset state
+2025-03-11 06:52:46,445.445 - CustomLogger - INFO - Play click()
+2025-03-11 06:52:47,729.729 - CustomLogger - INFO - Start stream
+2025-03-11 06:52:47,734.734 - CustomLogger - INFO - START LISTENING
+2025-03-11 06:53:17,092.092 - CustomLogger - INFO - __OY__! WW_prob: 0.9804783463478088, VAD_prob: 0.5228669047355652
+2025-03-11 06:53:17,095.095 - CustomLogger - INFO - VAD reset state
+2025-03-11 06:53:17,268.268 - CustomLogger - INFO - recorder is listening
+2025-03-11 06:53:18,087.087 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.7459790706634521 #
+2025-03-11 06:53:23,367.367 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.012624561786651611 #
+2025-03-11 06:53:23,367.367 - CustomLogger - INFO - File created
+2025-03-11 06:53:23,368.368 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 06:53:23,369.369 - CustomLogger - INFO - Audio terminate
+2025-03-11 06:53:23,373.373 - CustomLogger - INFO - Start send_file()
+2025-03-11 06:53:23,739.739 - CustomLogger - ERROR - Request error: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff50671f10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 06:53:23,740.740 - CustomLogger - ERROR - Failed to process server response: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff50671f10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 06:53:23,836.836 - CustomLogger - INFO - Start stream
+2025-03-11 06:53:23,839.839 - CustomLogger - INFO - START LISTENING
+2025-03-11 08:01:40,213.213 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
+2025-03-11 08:01:40,218.218 - CustomLogger - INFO - VAD reset state
+2025-03-11 08:01:40,264.264 - CustomLogger - INFO - Play click sound task!
+2025-03-11 08:01:41,543.543 - CustomLogger - INFO - Start stream
+2025-03-11 08:01:41,547.547 - CustomLogger - INFO - START LISTENING
+2025-03-11 08:01:55,157.157 - CustomLogger - INFO - __OY__! WW_prob: 0.9741979241371155, VAD_prob: 0.21373195946216583
+2025-03-11 08:01:55,160.160 - CustomLogger - INFO - VAD reset state
+2025-03-11 08:01:55,263.263 - CustomLogger - INFO - recorder is listening
+2025-03-11 08:01:56,889.889 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.8850684762001038 #
+2025-03-11 08:01:59,685.685 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.10325697064399719 #
+2025-03-11 08:01:59,685.685 - CustomLogger - INFO - File created
+2025-03-11 08:01:59,686.686 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 08:01:59,687.687 - CustomLogger - INFO - Audio terminate
+2025-03-11 08:01:59,691.691 - CustomLogger - INFO - Start send_file()
+2025-03-11 08:02:00,033.033 - CustomLogger - ERROR - Request error: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff849f7590>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 08:02:00,043.043 - CustomLogger - INFO - Play no_server_connect sound task!
+2025-03-11 08:02:08,047.047 - CustomLogger - ERROR - Failed to process server response: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff849f7590>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 08:02:08,139.139 - CustomLogger - INFO - Start stream
+2025-03-11 08:02:08,142.142 - CustomLogger - INFO - START LISTENING
+2025-03-11 08:02:12,594.594 - CustomLogger - INFO - __OY__! WW_prob: 0.9819483757019043, VAD_prob: 0.47761592268943787
+2025-03-11 08:02:12,597.597 - CustomLogger - INFO - VAD reset state
+2025-03-11 08:02:12,639.639 - CustomLogger - INFO - recorder is listening
+2025-03-11 08:02:13,760.760 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.7891144752502441 #
+2025-03-11 08:02:16,721.721 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.1022929772734642 #
+2025-03-11 08:02:16,721.721 - CustomLogger - INFO - File created
+2025-03-11 08:02:16,722.722 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 08:02:16,722.722 - CustomLogger - INFO - Audio terminate
+2025-03-11 08:02:16,727.727 - CustomLogger - INFO - Start send_file()
+2025-03-11 08:02:17,135.135 - CustomLogger - ERROR - Request error: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff84a09390>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 08:02:17,146.146 - CustomLogger - INFO - Play no_server_connect sound task!
+2025-03-11 08:02:25,147.147 - CustomLogger - ERROR - Failed to process server response: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff84a09390>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 08:02:25,240.240 - CustomLogger - INFO - Start stream
+2025-03-11 08:02:25,243.243 - CustomLogger - INFO - START LISTENING
+2025-03-11 08:02:35,776.776 - CustomLogger - INFO - __OY__! WW_prob: 0.95574551820755, VAD_prob: 0.4882601201534271
+2025-03-11 08:02:35,779.779 - CustomLogger - INFO - VAD reset state
+2025-03-11 08:02:35,849.849 - CustomLogger - INFO - recorder is listening
+2025-03-11 08:02:36,781.781 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.753193199634552 #
+2025-03-11 08:02:41,181.181 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.08860644698143005 #
+2025-03-11 08:02:41,182.182 - CustomLogger - INFO - File created
+2025-03-11 08:02:41,183.183 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 08:02:41,184.184 - CustomLogger - INFO - Audio terminate
+2025-03-11 08:02:41,188.188 - CustomLogger - INFO - Start send_file()
+2025-03-11 08:02:41,496.496 - CustomLogger - ERROR - Request error: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff84a09110>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 08:02:41,497.497 - CustomLogger - INFO - Play no_server_connect sound task!
+2025-03-11 08:02:49,468.468 - CustomLogger - ERROR - Failed to process server response: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff84a09110>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 08:02:49,559.559 - CustomLogger - INFO - Start stream
+2025-03-11 08:02:49,562.562 - CustomLogger - INFO - START LISTENING
+2025-03-11 08:02:54,013.013 - CustomLogger - INFO - __OY__! WW_prob: 0.9723582863807678, VAD_prob: 0.5314891338348389
+2025-03-11 08:02:54,015.015 - CustomLogger - INFO - VAD reset state
+2025-03-11 08:02:54,066.066 - CustomLogger - INFO - recorder is listening
+2025-03-11 08:03:00,140.140 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.022009989246726036 #
+2025-03-11 08:03:00,141.141 - CustomLogger - INFO - File not created!!
+2025-03-11 08:03:00,141.141 - CustomLogger - INFO - Audio terminate
+2025-03-11 08:03:00,242.242 - CustomLogger - INFO - Start stream
+2025-03-11 08:03:00,245.245 - CustomLogger - INFO - START LISTENING
+2025-03-11 08:04:07,020.020 - CustomLogger - INFO - __OY__! WW_prob: 0.9734626412391663, VAD_prob: 0.5434268116950989
+2025-03-11 08:04:07,022.022 - CustomLogger - INFO - VAD reset state
+2025-03-11 08:04:07,338.338 - CustomLogger - INFO - recorder is listening
+2025-03-11 08:04:08,557.557 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.8718064427375793 #
+2025-03-11 08:04:10,238.238 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.011407841928303242 #
+2025-03-11 08:04:10,239.239 - CustomLogger - INFO - File created
+2025-03-11 08:04:10,240.240 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 08:04:10,240.240 - CustomLogger - INFO - Audio terminate
+2025-03-11 08:04:10,244.244 - CustomLogger - INFO - Start send_file()
+2025-03-11 08:04:10,605.605 - CustomLogger - ERROR - Request error: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff84a19950>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 08:04:10,615.615 - CustomLogger - INFO - Play no_server_connect sound task!
+2025-03-11 08:04:18,611.611 - CustomLogger - ERROR - Failed to process server response: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff84a19950>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 08:04:18,702.702 - CustomLogger - INFO - Start stream
+2025-03-11 08:04:18,705.705 - CustomLogger - INFO - START LISTENING
+2025-03-11 08:04:22,835.835 - CustomLogger - INFO - __OY__! WW_prob: 0.9634859561920166, VAD_prob: 0.02148229070007801
+2025-03-11 08:04:22,838.838 - CustomLogger - INFO - VAD reset state
+2025-03-11 08:04:22,867.867 - CustomLogger - INFO - recorder is listening
+2025-03-11 08:04:24,082.082 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.8395329117774963 #
+2025-03-11 08:04:37,042.042 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.3208771049976349 #
+2025-03-11 08:04:37,043.043 - CustomLogger - INFO - File created
+2025-03-11 08:04:37,044.044 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 08:04:37,045.045 - CustomLogger - INFO - Audio terminate
+2025-03-11 08:04:37,049.049 - CustomLogger - INFO - Start send_file()
+2025-03-11 08:04:37,313.313 - CustomLogger - ERROR - Request error: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff84a25790>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 08:04:37,314.314 - CustomLogger - INFO - Play no_server_connect sound task!
+2025-03-11 08:04:45,275.275 - CustomLogger - ERROR - Failed to process server response: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff84a25790>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 08:04:45,366.366 - CustomLogger - INFO - Start stream
+2025-03-11 08:04:45,369.369 - CustomLogger - INFO - START LISTENING
+2025-03-11 08:05:07,101.101 - CustomLogger - INFO - __OY__! WW_prob: 0.9542322754859924, VAD_prob: 0.2920543849468231
+2025-03-11 08:05:07,104.104 - CustomLogger - INFO - VAD reset state
+2025-03-11 08:05:07,272.272 - CustomLogger - INFO - recorder is listening
+2025-03-11 08:05:09,212.212 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.849461019039154 #
+2025-03-11 08:05:10,738.738 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.016575900837779045 #
+2025-03-11 08:05:10,738.738 - CustomLogger - INFO - File created
+2025-03-11 08:05:10,739.739 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 08:05:10,739.739 - CustomLogger - INFO - Audio terminate
+2025-03-11 08:05:10,745.745 - CustomLogger - INFO - Start send_file()
+2025-03-11 08:05:11,106.106 - CustomLogger - ERROR - Request error: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff84a194d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 08:05:11,106.106 - CustomLogger - INFO - Play no_server_connect sound task!
+2025-03-11 08:05:19,072.072 - CustomLogger - ERROR - Failed to process server response: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff84a194d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 08:05:19,162.162 - CustomLogger - INFO - Start stream
+2025-03-11 08:05:19,165.165 - CustomLogger - INFO - START LISTENING
+2025-03-11 08:05:35,456.456 - CustomLogger - INFO - __OY__! WW_prob: 0.9706512689590454, VAD_prob: 0.3146163523197174
+2025-03-11 08:05:35,458.458 - CustomLogger - INFO - VAD reset state
+2025-03-11 08:05:35,550.550 - CustomLogger - INFO - recorder is listening
+2025-03-11 08:05:37,103.103 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.8199668526649475 #
+2025-03-11 08:05:39,983.983 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.1009027436375618 #
+2025-03-11 08:05:39,984.984 - CustomLogger - INFO - File created
+2025-03-11 08:05:39,985.985 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 08:05:39,985.985 - CustomLogger - INFO - Audio terminate
+2025-03-11 08:05:39,992.992 - CustomLogger - INFO - Start send_file()
+2025-03-11 08:05:40,294.294 - CustomLogger - ERROR - Request error: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff84a19f90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 08:05:40,294.294 - CustomLogger - INFO - Play no_server_connect sound task!
+2025-03-11 08:05:48,260.260 - CustomLogger - ERROR - Failed to process server response: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff84a19f90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 08:05:48,351.351 - CustomLogger - INFO - Start stream
+2025-03-11 08:05:48,354.354 - CustomLogger - INFO - START LISTENING
+2025-03-11 08:05:53,445.445 - CustomLogger - INFO - __OY__! WW_prob: 0.974983274936676, VAD_prob: 0.5698174834251404
+2025-03-11 08:05:53,448.448 - CustomLogger - INFO - VAD reset state
+2025-03-11 08:05:53,488.488 - CustomLogger - INFO - recorder is listening
+2025-03-11 08:05:55,092.092 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.7163355946540833 #
+2025-03-11 08:06:00,612.612 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.07620720565319061 #
+2025-03-11 08:06:00,613.613 - CustomLogger - INFO - File created
+2025-03-11 08:06:00,614.614 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 08:06:00,614.614 - CustomLogger - INFO - Audio terminate
+2025-03-11 08:06:00,620.620 - CustomLogger - INFO - Start send_file()
+2025-03-11 08:06:00,986.986 - CustomLogger - ERROR - Request error: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff84a0a490>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 08:06:00,997.997 - CustomLogger - INFO - Play no_server_connect sound task!
+2025-03-11 08:06:04,517.517 - CustomLogger - INFO - Exiting program...
+2025-03-11 08:50:30,779.779 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
+2025-03-11 08:50:30,780.780 - CustomLogger - INFO - VAD reset state
+2025-03-11 08:50:30,822.822 - CustomLogger - INFO - Play click sound task!
+2025-03-11 08:50:32,096.096 - CustomLogger - INFO - Start stream
+2025-03-11 08:50:32,100.100 - CustomLogger - INFO - START LISTENING
+2025-03-11 08:50:36,663.663 - CustomLogger - INFO - __OY__! WW_prob: 0.9649299383163452, VAD_prob: 0.027616331353783607
+2025-03-11 08:50:36,667.667 - CustomLogger - INFO - VAD reset state
+2025-03-11 08:50:36,728.728 - CustomLogger - INFO - recorder is listening
+2025-03-11 08:50:38,308.308 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.7737141251564026 #
+2025-03-11 08:50:40,548.548 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.10304561257362366 #
+2025-03-11 08:50:40,549.549 - CustomLogger - INFO - File created
+2025-03-11 08:50:40,550.550 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 08:50:40,550.550 - CustomLogger - INFO - Audio terminate
+2025-03-11 08:50:40,554.554 - CustomLogger - INFO - Start send_file()
+2025-03-11 08:50:40,880.880 - CustomLogger - ERROR - Request error: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff709b7450>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 08:50:40,881.881 - CustomLogger - INFO - Play no_server_connect sound task!
+2025-03-11 08:50:48,848.848 - CustomLogger - ERROR - Failed to process server response: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff709b7450>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 08:50:48,940.940 - CustomLogger - INFO - Start stream
+2025-03-11 08:50:48,943.943 - CustomLogger - INFO - START LISTENING
+2025-03-11 08:50:57,507.507 - CustomLogger - INFO - Exiting program...
+2025-03-11 08:51:12,880.880 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
+2025-03-11 08:51:12,881.881 - CustomLogger - INFO - VAD reset state
+2025-03-11 08:51:12,923.923 - CustomLogger - INFO - Play click sound task!
+2025-03-11 08:51:14,195.195 - CustomLogger - INFO - Start stream
+2025-03-11 08:51:14,198.198 - CustomLogger - INFO - START LISTENING
+2025-03-11 08:51:17,500.500 - CustomLogger - INFO - Exiting program...

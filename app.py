@@ -10,6 +10,7 @@ import threading
 import subprocess
 from settings_info_device.about_me import DeviceInfo
 from settings_info_device.make_settings import MakeSettings
+from service_sounds.play_sound import SystemSound
 from config import Config
 from castom_logger import CustomLogger
 import tempfile
@@ -24,14 +25,7 @@ get_rec = Recording(config, logger)
 vad = SileroVAD(config=config, logger=logger)
 animate = Animate()
 device_info = DeviceInfo()
-
-def click()->None:
-    command = ["aplay", './service_sounds/click.wav']
-    logger.info('Play click()')
-    try:
-        result = subprocess.run(command, check=True, text=True, capture_output=True)
-    except subprocess.CalledProcessError as e:
-        logger.error(f"Fucking ERROR: {str(e.stderr)}")
+system_sound = SystemSound(config, logger)
 
 
 def send_file(binary_audio:bytes, device_info:dict)->tuple:
@@ -91,6 +85,7 @@ def scenario(communication):
             except subprocess.CalledProcessError as e:
                 logger.error(f"PLAY ERROR: {str(e.stderr)}")
         except Exception as e:
+            system_sound.play_system_sound('no_server_connect')
             logger.error(f"Failed to process server response: {e}")
     
     animate.set_task('terminate_session')
@@ -181,7 +176,7 @@ def main()->None:
 
 
 if __name__ == "__main__":
-    click()
+    system_sound.play_system_sound('click')
     while True:
         try:
             main()
