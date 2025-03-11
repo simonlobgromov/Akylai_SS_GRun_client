@@ -47,11 +47,15 @@ def send_file(binary_audio:bytes, device_info:dict)->tuple:
             response_audio = response.content
             setting_config = json.loads(response.headers.get('X-Settings', '{}'))
 
-            with tempfile.NamedTemporaryFile(suffix='.wav', delete=False) as temp_file:
-                temp_file.write(response_audio)
-                temp_file_path = temp_file.name
+            # with tempfile.NamedTemporaryFile(suffix='.wav', delete=False) as temp_file:
+            #     temp_file.write(response_audio)
+            #     temp_file_path = temp_file.name
+            response_audio_path = './responce_audio/response_audio.wav'
+            with open(response_audio_path, 'wb') as f:
+                f.write(response_audio)
+
             logger.info('End send_file(). File ressived')
-            return temp_file_path, setting_config
+            return response_audio_path, setting_config
         else:
             logger.error(f"ERROR: {response.status_code}, {response.text}")
             raise Exception(f"Server error: {response.status_code}")
@@ -86,7 +90,7 @@ def scenario(communication):
                     animate.set_task('play_answer')
                     logger.info('Start PLAY')
                     result = subprocess.run(command, check=True, text=True, capture_output=True)
-                    os.unlink(audio_path)
+                    # os.unlink(audio_path)
                 except subprocess.CalledProcessError as e:
                     logger.error(f"PLAY ERROR: {str(e.stderr)}")
             except Exception as e:

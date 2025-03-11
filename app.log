@@ -2927,3 +2927,257 @@ aplay: main:831: audio open error: No such device
 2025-03-11 11:35:20,549.549 - CustomLogger - INFO - Start stream
 2025-03-11 11:35:20,552.552 - CustomLogger - INFO - START LISTENING
 2025-03-11 11:35:31,687.687 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:35:41,849.849 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:35:58,967.967 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:36:09,129.129 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:36:19,289.289 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:36:29,449.449 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:36:39,609.609 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:36:49,769.769 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:36:59,929.929 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:37:10,089.089 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:37:20,249.249 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:37:44,569.569 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:37:54,729.729 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:38:08,489.489 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:38:27,129.129 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:38:37,289.289 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:38:54,969.969 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:39:05,129.129 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:39:15,289.289 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:39:25,449.449 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:39:35,609.609 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:39:45,769.769 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:39:58,926.926 - CustomLogger - INFO - __OY__! WW_prob: 0.9643226265907288, VAD_prob: 0.2938244640827179
+2025-03-11 11:39:58,934.934 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:39:58,998.998 - CustomLogger - INFO - recorder is listening
+2025-03-11 11:40:05,055.055 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.025077981874346733 #
+2025-03-11 11:40:05,056.056 - CustomLogger - INFO - File not created!!
+2025-03-11 11:40:05,056.056 - CustomLogger - INFO - Audio terminate
+2025-03-11 11:40:05,155.155 - CustomLogger - INFO - Start stream
+2025-03-11 11:40:05,158.158 - CustomLogger - INFO - START LISTENING
+2025-03-11 11:40:10,249.249 - CustomLogger - INFO - __OY__! WW_prob: 0.9671982526779175, VAD_prob: 0.2347193956375122
+2025-03-11 11:40:10,257.257 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:40:10,309.309 - CustomLogger - INFO - recorder is listening
+2025-03-11 11:40:11,737.737 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.9091933369636536 #
+2025-03-11 11:40:13,498.498 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.08708439022302628 #
+2025-03-11 11:40:13,498.498 - CustomLogger - INFO - File created
+2025-03-11 11:40:13,499.499 - CustomLogger - INFO - Audio prepared for sending
+2025-03-11 11:40:13,499.499 - CustomLogger - INFO - Audio terminate
+2025-03-11 11:40:13,504.504 - CustomLogger - INFO - Start send_file()
+2025-03-11 11:40:13,862.862 - CustomLogger - ERROR - Request error: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff5c6fe050>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 11:40:13,873.873 - CustomLogger - INFO - Play no_server_connect sound task!
+2025-03-11 11:40:21,877.877 - CustomLogger - ERROR - Failed to process server response: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff5c6fe050>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-03-11 11:40:21,967.967 - CustomLogger - INFO - Start stream
+2025-03-11 11:40:21,970.970 - CustomLogger - INFO - START LISTENING
+2025-03-11 11:40:33,114.114 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:40:43,279.279 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:40:53,443.443 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:41:03,606.606 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:41:13,768.768 - CustomLogger - INFO - VAD reset state
+1970-01-01 00:00:55,643.643 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
+1970-01-01 00:00:55,648.648 - CustomLogger - INFO - VAD reset state
+1970-01-01 00:00:55,699.699 - CustomLogger - INFO - Play no_wifi sound task!
+1970-01-01 00:01:01,897.897 - CustomLogger - INFO - WiFi is not on point!
+1970-01-01 00:01:01,982.982 - CustomLogger - INFO - Start stream
+1970-01-01 00:01:01,986.986 - CustomLogger - INFO - START LISTENING
+1970-01-01 00:01:11,424.424 - CustomLogger - INFO - __OY__! WW_prob: 0.98502117395401, VAD_prob: 0.04391499236226082
+1970-01-01 00:01:11,429.429 - CustomLogger - INFO - Audio terminate
+1970-01-01 00:01:11,437.437 - CustomLogger - INFO - Play wifi_instruction sound task!
+1970-01-01 00:01:21,133.133 - CustomLogger - INFO - Play click sound task!
+1970-01-01 00:01:23,783.783 - CustomLogger - INFO - WiFi listener: Listening...
+1970-01-01 00:01:23,863.863 - CustomLogger - INFO - WiFi listener: Listening...
+1970-01-01 00:01:23,943.943 - CustomLogger - INFO - WiFi listener: Listening...
+1970-01-01 00:01:24,023.023 - CustomLogger - INFO - WiFi listener: Listening...
+1970-01-01 00:01:24,025.025 - CustomLogger - INFO - WiFi listener: Found Start!
+1970-01-01 00:01:24,026.026 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:24,103.103 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:24,183.183 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:24,263.263 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:24,343.343 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:24,423.423 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:24,503.503 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:24,583.583 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:24,663.663 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:24,743.743 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:24,823.823 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:24,903.903 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:24,983.983 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:25,063.063 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:25,143.143 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:25,223.223 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:25,303.303 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:25,383.383 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:25,463.463 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:25,543.543 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:25,623.623 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:25,703.703 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:25,783.783 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:25,863.863 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:25,943.943 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:26,023.023 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:26,103.103 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:26,183.183 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:26,263.263 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:26,343.343 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:26,423.423 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:26,503.503 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:26,583.583 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:26,663.663 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:26,743.743 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:26,823.823 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:26,903.903 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:26,983.983 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:27,063.063 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:27,143.143 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:27,223.223 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:27,303.303 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:27,383.383 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:27,463.463 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:27,543.543 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:27,623.623 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:27,703.703 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:27,783.783 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:27,863.863 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:27,943.943 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:28,023.023 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:28,103.103 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:28,183.183 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:28,263.263 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:28,343.343 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:28,423.423 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:28,503.503 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:28,583.583 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:28,663.663 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:28,743.743 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:28,823.823 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:28,903.903 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:28,983.983 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:29,063.063 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:29,143.143 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:29,223.223 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:29,303.303 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:29,383.383 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:29,463.463 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:29,543.543 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:29,623.623 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:29,703.703 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:29,783.783 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:29,863.863 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:29,943.943 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:30,023.023 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:30,103.103 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:30,183.183 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:30,263.263 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:30,343.343 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:30,423.423 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:30,503.503 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:30,583.583 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:30,663.663 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:30,743.743 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:30,823.823 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:30,903.903 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:30,983.983 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:31,063.063 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:31,143.143 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:31,223.223 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:31,303.303 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:31,383.383 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:31,463.463 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:31,543.543 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:31,623.623 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:31,703.703 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:31,783.783 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:31,863.863 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:31,943.943 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:32,023.023 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:32,103.103 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:32,183.183 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:32,264.264 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:32,343.343 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:32,423.423 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:32,503.503 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:32,583.583 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:32,663.663 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:32,743.743 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:32,823.823 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:32,903.903 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:32,983.983 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:33,063.063 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:33,143.143 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:33,223.223 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:33,303.303 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:33,383.383 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:33,463.463 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:33,543.543 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:33,623.623 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:33,703.703 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:33,783.783 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:33,863.863 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:33,943.943 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:34,023.023 - CustomLogger - INFO - WiFi listener: start_rec
+1970-01-01 00:01:34,023.023 - CustomLogger - INFO - WiFi listener: Finished recording.
+1970-01-01 00:01:34,118.118 - CustomLogger - INFO - WiFi listener: result: Log:Pisya_miniPass:89050594659
+1970-01-01 00:01:34,119.119 - CustomLogger - INFO - WiFi listener: Added new network configuration: network={
+	ssid="Pisya_mini"
+	psk="89050594659"
+}
+1970-01-01 00:00:55,121.121 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
+1970-01-01 00:00:55,126.126 - CustomLogger - INFO - VAD reset state
+1970-01-01 00:00:55,178.178 - CustomLogger - INFO - Play click sound task!
+1970-01-01 00:00:56,381.381 - CustomLogger - INFO - WiFi is on point!
+1970-01-01 00:00:56,464.464 - CustomLogger - INFO - Start stream
+1970-01-01 00:00:56,469.469 - CustomLogger - INFO - START LISTENING
+1970-01-01 00:01:01,910.910 - CustomLogger - INFO - __OY__! WW_prob: 0.9805859923362732, VAD_prob: 0.030847057700157166
+1970-01-01 00:01:01,918.918 - CustomLogger - INFO - VAD reset state
+1970-01-01 00:01:01,981.981 - CustomLogger - INFO - recorder is listening
+1970-01-01 00:01:03,316.316 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.8588612675666809 #
+1970-01-01 00:01:04,996.996 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.07613622397184372 #
+1970-01-01 00:01:04,996.996 - CustomLogger - INFO - File created
+1970-01-01 00:01:04,997.997 - CustomLogger - INFO - Audio prepared for sending
+1970-01-01 00:01:04,998.998 - CustomLogger - INFO - Audio terminate
+1970-01-01 00:01:05,002.002 - CustomLogger - INFO - Start send_file()
+1970-01-01 00:01:05,637.637 - CustomLogger - ERROR - Request error: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff7725aa90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+1970-01-01 00:01:05,638.638 - CustomLogger - INFO - Play no_server_connect sound task!
+1970-01-01 00:01:13,607.607 - CustomLogger - ERROR - Failed to process server response: HTTPConnectionPool(host='50.217.254.161', port=40967): Max retries exceeded with url: /process_audio/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff7725aa90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+1970-01-01 00:01:13,698.698 - CustomLogger - INFO - Start stream
+1970-01-01 00:01:13,701.701 - CustomLogger - INFO - START LISTENING
+1970-01-01 00:01:37,638.638 - CustomLogger - INFO - VAD reset state
+1970-01-01 00:01:47,798.798 - CustomLogger - INFO - VAD reset state
+1970-01-01 00:01:57,958.958 - CustomLogger - INFO - VAD reset state
+1970-01-01 00:02:08,118.118 - CustomLogger - INFO - VAD reset state
+1970-01-01 00:02:18,278.278 - CustomLogger - INFO - VAD reset state
+1970-01-01 00:02:28,438.438 - CustomLogger - INFO - VAD reset state
+1970-01-01 00:02:38,598.598 - CustomLogger - INFO - VAD reset state
+1970-01-01 00:02:48,758.758 - CustomLogger - INFO - VAD reset state
+1970-01-01 00:03:04,998.998 - CustomLogger - INFO - VAD reset state
+1970-01-01 00:03:06,156.156 - CustomLogger - INFO - __OY__! WW_prob: 0.9807112812995911, VAD_prob: 0.2569176256656647
+1970-01-01 00:03:06,164.164 - CustomLogger - INFO - VAD reset state
+1970-01-01 00:03:06,170.170 - CustomLogger - INFO - recorder is listening
+1970-01-01 00:03:06,934.934 - CustomLogger - INFO - #___START REC___ VAD_prob: 0.8021225333213806 #
+1970-01-01 00:03:08,838.838 - CustomLogger - INFO - #___STOP REC___ VAD_prob: 0.08798813074827194 #
+1970-01-01 00:03:08,838.838 - CustomLogger - INFO - File created
+1970-01-01 00:03:08,839.839 - CustomLogger - INFO - Audio prepared for sending
+1970-01-01 00:03:08,839.839 - CustomLogger - INFO - Audio terminate
+1970-01-01 00:03:08,844.844 - CustomLogger - INFO - Start send_file()
+1970-01-01 00:03:16,577.577 - CustomLogger - INFO - End send_file(). File ressived
+1970-01-01 00:03:16,587.587 - CustomLogger - INFO - Start PLAY
+1970-01-01 00:03:22,358.358 - CustomLogger - INFO - Start stream
+1970-01-01 00:03:22,361.361 - CustomLogger - INFO - START LISTENING
+1970-01-01 00:03:37,338.338 - CustomLogger - INFO - VAD reset state
+1970-01-01 00:03:47,498.498 - CustomLogger - INFO - VAD reset state
+1970-01-01 00:03:57,658.658 - CustomLogger - INFO - VAD reset state
+1970-01-01 00:04:07,818.818 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:51:07,864.864 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
+2025-03-11 11:51:07,868.868 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:51:07,920.920 - CustomLogger - INFO - Play click sound task!
+2025-03-11 11:51:09,124.124 - CustomLogger - INFO - WiFi is on point!
+2025-03-11 11:51:09,208.208 - CustomLogger - INFO - Start stream
+2025-03-11 11:51:09,212.212 - CustomLogger - INFO - START LISTENING
+2025-03-11 11:51:21,898.898 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:51:32,058.058 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:51:42,218.218 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:51:52,378.378 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:52:02,538.538 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:52:12,698.698 - CustomLogger - INFO - VAD reset state
+2025-03-11 11:52:22,858.858 - CustomLogger - INFO - VAD reset state
