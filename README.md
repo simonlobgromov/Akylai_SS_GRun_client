@@ -1,3 +1,3 @@
 # AkylAI Smart Speaker
 
-Client Google Run
+Client Virtual Mashine
