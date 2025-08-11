@@ -35,15 +35,15 @@ sequenceDiagram
   participant VAD as Silero VAD
   participant WW as Wake Model
   participant Rec as Recorder
-  participant UI as Animation/Sounds
+  participant UI as Animation_Sounds
   participant Srv as Cloud Server
 
   Mic->>VAD: stream CHUNK=1280 @ 16kHz
   VAD-->>WW: if vad_prob > THRESHOLD_VAD
   WW-->>WW: slide BUFFER_SIZE=13, compute wake prob
-  WW-->>UI: if prob >= THRESHOLD_WW → trigger scenario
+  WW-->>UI: if prob >= THRESHOLD_WW -> trigger scenario
   par UI thread
-    UI-->>UI: play listening/sending/answer GIF
+    UI-->>UI: play listening / sending / answer GIF
   and Telemetry thread
     UI-->>Srv: collect DeviceInfo (amixer, battery, geocoder)
   end
@@ -51,7 +51,9 @@ sequenceDiagram
   Rec-->>WW: stop when trailing silence reached
   WW->>Srv: POST /process_audio (multipart audio, X-Device-Config)
   Srv-->>WW: 200 OK + audio body + X-Settings
-  WW->>UI: play response via aplay; apply settings
+  WW->>UI: play response via aplay
+  WW->>UI: apply settings
+
 ```
 
 
