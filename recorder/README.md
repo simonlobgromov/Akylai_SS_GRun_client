@@ -1,102 +1,121 @@
-# Документация модуля записи голоса
+# Voice Recording Module Documentation
 
-## Обзор
-Данный код реализует запись голоса с использованием алгоритма обнаружения голосовой активности (VAD). Он автоматически начинает запись при обнаружении речи и останавливается после определенного периода тишины. Реализация использует PyAudio для захвата звука, PyTorch для обработки данных и включает умные алгоритмы обнаружения голоса.
+## Overview
+This code implements voice recording using a Voice Activity Detection (VAD) algorithm. It automatically starts recording when speech is detected and stops after a defined period of silence. The implementation uses PyAudio for audio capture, PyTorch for processing, and includes smart voice‑detection logic.
 
-## Зависимости
+## Dependencies
 - torch
 - pyaudio
 - scipy.io.wavfile
 - collections (deque)
 
-## Основные параметры
+Note: The implementation also uses `io` and the standard `wave` module to assemble the final WAV in memory.
 
-### Конфигурация аудио
-- `FORMAT = pyaudio.paFloat32`: Формат аудио - 32-битное число с плавающей точкой
-- `CHANNELS = 1`: Моно запись
-- `RATE = 16000`: Частота дискретизации 16кГц
-- `CHUNK = 1280`: Количество сэмплов в одном чанке (блоке) аудио
-- `PATH = './recorder/recording.wav'`: Путь сохранения записи по умолчанию
+## Key parameters
 
-### Параметры управления записью
-- `REC_BUFFER_SIZE = 5`: Размер кольцевого буфера для хранения последних аудио чанков
-- `min_time = 6`: Минимальная длительность записи в секундах
-- `MIN_NUM_CHUNKS`: Рассчитанное минимальное количество чанков на основе min_time
-  - Формула: `min_time * RATE / CHUNK`
-  - Используется для обеспечения минимальной длины записи
+### Audio configuration
+- `FORMAT = pyaudio.paFloat32`: Audio format — 32‑bit floating point
+- `CHANNELS = 1`: Mono recording
+- `RATE = 16000`: Sample rate 16 kHz
+- `CHUNK = 1280`: Number of samples per audio chunk (block)
+- `PATH = './recorder/recording.wav'`: Default save path (if you choose to persist to disk)
 
-### Параметры обнаружения голоса
-- `THRESHOLD_VAD = 0.7`: Порог обнаружения голосовой активности (от 0.0 до 1.0)
-- `NUM_EMPTY_END_CHUNKS = 20`: Количество тихих чанков, необходимых для остановки записи
-- `TOLERANCE = 3`: Допуск на короткие периоды тишины во время речи
+### Recording control parameters
+- `REC_BUFFER_SIZE = 5`: Size of the ring buffer that keeps the last audio chunks
+- `min_time = 6`: Minimum recording duration in seconds
+- `MIN_NUM_CHUNKS`: Computed minimum number of chunks based on `min_time`
+  - Formula: `min_time * RATE / CHUNK`
+  - Ensures minimal recording length
 
-## Основной цикл записи
+### Voice detection parameters
+- `THRESHOLD_VAD = 0.7`: VAD probability threshold (0.0 to 1.0)
+- `NUM_EMPTY_END_CHUNKS = 20`: Number of quiet chunks required to stop recording
+- `TOLERANCE = 3`: Tolerance for short periods of silence during speech
 
-### Алгоритм работы цикла
-1. **Инициализация буферов и переменных**:
-   - `buffer`: Кольцевой буфер для хранения последних аудио чанков
-   - `audio`: Список для хранения записанного аудио
-   - `start_critery`: Флаг начала записи
-   - `stop_critery`: Флаг окончания записи
+## Main recording loop
 
-2. **Процесс записи**:
+### Loop algorithm
+1. Initialization of buffers and flags:
+   - `buffer`: a ring buffer that holds the last audio chunks prior to start
+   - `audio`: list holding recorded audio chunks
+   - `start_critery`: flag indicating that recording has started
+   - `stop_critery`: flag indicating that recording has finished
+
+2. Recording process:
    ```python
    while True:
-       # Считывание аудио чанка
+       # Read an audio chunk
        data = communication.stream.read(communication.CHUNK)
        chunk = torch.frombuffer(data, dtype=torch.float32)
    ```
 
-3. **Логика определения голоса**:
-   - Если запись уже началась (`start_critery = True`):
-     - Добавляем чанк в основной буфер записи
-     - Проверяем вероятность голоса через VAD
-     - Если голос не обнаружен (ниже `THRESHOLD_VAD`):
-       - Уменьшаем счетчик пустых чанков
-       - При достижении нуля останавливаем запись
-     - Если голос обнаружен:
-       - Сбрасываем счетчик пустых чанков
+3. Voice logic:
+   - If recording has already started (`start_critery = True`):
+     - Append the chunk to the main recording buffer
+     - Check VAD probability
+     - If voice is not detected (below `THRESHOLD_VAD`):
+       - Decrease the counter of empty end chunks
+       - When it reaches zero, stop recording
+     - If voice is detected:
+       - Reset the empty‑end counter (with `TOLERANCE` applied)
    
-   - Если запись еще не началась:
-     - Добавляем чанк в кольцевой буфер
-     - Проверяем минимальное время записи
-     - При обнаружении голоса начинаем запись
+   - If recording has not started yet:
+     - Append the chunk to the ring buffer
+     - Check the minimum time condition
+     - When voice is detected, start the recording and prepend the buffered audio
 
-4. **Завершение записи**:
-   - Объединение всех записанных чанков
-   - Сохранение в WAV файл
+4. Finish recording:
+   - Join all recorded chunks
+   - Save to a WAV file or return in‑memory bytes
 
-### Особенности работы
+### Operational specifics
 
-1. **Предварительный буфер**:
-   - Сохраняет последние несколько чанков перед обнаружением голоса
-   - Позволяет не потерять начало фразы
+1. Pre‑buffer
+   - Stores the last few chunks before the start trigger
+   - Ensures the beginning of the utterance is not lost
 
-2. **Умное определение окончания речи**:
-   - Использует систему толерантности к коротким паузам
-   - Требует длительного периода тишины для остановки
+2. Smart end‑of‑speech detection
+   - Uses tolerance for short pauses
+   - Requires a sufficiently long silence tail to stop
 
-3. **Защита от ложных срабатываний**:
-   - Параметр `TOLERANCE` позволяет игнорировать короткие паузы
-   - Система требует устойчивого сигнала для начала записи
+3. False‑trigger protection
+   - `TOLERANCE` ignores short gaps
+   - System requires a stable signal to start recording
 
-### Настройка параметров
+### Parameter tuning
+For best performance adjust:
+- `THRESHOLD_VAD`: increasing makes the detector less sensitive
+- `NUM_EMPTY_END_CHUNKS`: increasing allows longer pauses before stop
+- `TOLERANCE`: increasing makes the system more robust to short pauses
+- `REC_BUFFER_SIZE`: controls how much pre‑speech audio is retained
 
-Для оптимальной работы можно настроить следующие параметры:
-- `THRESHOLD_VAD`: Увеличение делает детектор менее чувствительным
-- `NUM_EMPTY_END_CHUNKS`: Увеличение даёт больше времени на паузы
-- `TOLERANCE`: Увеличение делает систему более устойчивой к паузам
-- `REC_BUFFER_SIZE`: Влияет на количество сохраняемого аудио перед началом фразы
+## Usage example
 
-## Пример использования
-
+Minimal example using the current `Recording` class API from `recorder/record.py`:
 ```python
-# Создание экземпляра коммуникации
-communication = AudioCommunication(RATE, CHANNELS, FORMAT, CHUNK)
+from recorder.record import Recording
+from VAD_model.vad import SileroVAD
+from config import Config
+from castom_logger import CustomLogger
 
-# Создание VAD модели
-vad_model = VADModel()
+# App-level stream should expose: .stream (PyAudio stream), CHUNK, CHANNELS, RATE, FORMAT, and .audio (PyAudio)
+from app import Stream  # or your own compatible wrapper
 
-# Запуск записи
-get_rec(communication, vad_model.predict)
+config = Config()
+logger = CustomLogger()
+recorder = Recording(config, logger)
+vad = SileroVAD(config=config, logger=logger)
+
+communication = Stream(config)
+communication.start_stream()
+
+wav_bytes = recorder(communication, vad)
+communication.audio_terminate()
+
+# Optionally persist to disk
+if wav_bytes:
+    with open('./recorder/recording.wav', 'wb') as f:
+        f.write(wav_bytes)
 ```
+
+If you already use the full application flow (`app.py`), the `Recording` instance is created and invoked internally during the wake scenario.

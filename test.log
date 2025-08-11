@@ -1,8 +1,0 @@
-2025-04-03 22:12:33,924.924 - CustomLogger - INFO - VAD ./VAD_model/silero_vad_old_1280.jit Loaded
-2025-04-03 22:12:33,924.924 - CustomLogger - INFO - VAD reset state
-2025-04-03 22:12:34,378.378 - CustomLogger - INFO - Start stream
-2025-04-03 22:12:34,746.746 - CustomLogger - INFO - START LISTENING
-2025-04-03 22:12:43,186.186 - CustomLogger - INFO - __OY__! WW_prob: 0.9679379463195801, VAD_prob: 0.25425437092781067
-2025-04-03 22:12:43,189.189 - CustomLogger - INFO - VAD reset state
-2025-04-03 22:12:43,235.235 - CustomLogger - INFO - recorder is listening
-2025-04-03 22:12:45,095.095 - CustomLogger - INFO - Exiting program...
